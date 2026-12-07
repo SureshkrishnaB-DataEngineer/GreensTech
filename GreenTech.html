@@ -1,0 +1,1748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Greens Technologies — No 1 Software Training Institute in Chennai | Student Form</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Playfair Display Italic -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+            serifItalic: ['"Playfair Display"', 'Georgia', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --gt-primary: #1B3B22;
+      --gt-primary-dark: #142C19;
+      --gt-accent: #4A7730;
+      --gt-gold: #D4AF37;
+      --gt-gold-soft: #FDF8E7;
+      --gt-canvas: #F7FAF7;
+      --gt-sage: #EBF2EC;
+      --gt-border: #E5ECE7;
+    }
+    html { scroll-behavior: smooth; overflow-x: hidden; }
+    body { background-color: var(--gt-canvas); color: #112217; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; overflow-x: hidden; -webkit-tap-highlight-color: transparent; }
+
+    /* Brand Utilities */
+    .bg-gt-primary { background-color: var(--gt-primary); }
+    .bg-gt-primary:hover { background-color: var(--gt-primary-dark); }
+    .text-gt-primary { color: var(--gt-primary); }
+    .text-gt-accent { color: var(--gt-accent); }
+    .bg-gt-sage { background-color: var(--gt-sage); }
+    .border-gt { border-color: var(--gt-border); }
+    .grad-progress { background: linear-gradient(90deg, var(--gt-primary) 0%, var(--gt-accent) 100%); }
+    .grad-top-accent { background: linear-gradient(90deg, var(--gt-primary) 0%, var(--gt-accent) 65%, var(--gt-gold) 100%); }
+
+    /* Stacked Wordmark */
+    .gt-wm-top { font-weight: 800; letter-spacing: 0.12em; line-height: 1.05; text-transform: uppercase; }
+    .gt-wm-bot { font-weight: 500; font-size: 0.56em; letter-spacing: 0.24em; line-height: 1.25; text-transform: uppercase; }
+
+    /* Touch & iOS Anti-Zoom */
+    input:not([type="checkbox"]):not([type="radio"]):not([type="color"]), select, textarea { font-size: 16px; min-height: 44px; }
+    @media (min-width: 640px) {
+      input:not([type="checkbox"]):not([type="radio"]):not([type="color"]), select, textarea { font-size: 14px; }
+    }
+    .touch-btn { min-height: 44px; }
+
+    /* Form Question Cards */
+    .q-card { position: relative; background: #FFF; border: 1px solid #E2EAE4; border-radius: 14px; overflow: hidden; transition: border-color .2s, box-shadow .2s; }
+    .q-card::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: transparent; transition: background .2s; }
+    .q-card:focus-within::before { background: var(--gt-primary); }
+    .q-card:focus-within { border-color: color-mix(in srgb, var(--gt-primary) 45%, #E2EAE4); box-shadow: 0 8px 22px -8px rgba(27,59,34,.14); }
+    .q-card.has-error { border-color: #DC2626; }
+    .q-card.has-error::before { background: #DC2626; }
+    .gt-input:focus { outline: none; border-color: var(--gt-primary); box-shadow: 0 0 0 3px color-mix(in srgb, var(--gt-primary) 14%, transparent); }
+
+    /* Selectable Chips */
+    .chip-input:checked + .chip-label { background-color: var(--gt-sage); border-color: var(--gt-primary); color: var(--gt-primary); box-shadow: 0 0 0 1px var(--gt-primary); }
+
+    /* WhatsApp Chat Bubble */
+    .wa-bg { background-color: #ECE5DD; background-image: radial-gradient(rgba(27,59,34,.08) 1px, transparent 1px); background-size: 16px 16px; }
+    .wa-bubble { background: #DCF8C6; border-radius: 12px 0 12px 12px; box-shadow: 0 1px 2px rgba(0,0,0,.12); }
+
+    /* Helpers */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    @keyframes popIn { 0% { transform: scale(.7); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+    .animate-pop { animation: popIn .35s cubic-bezier(.16,1,.3,1) forwards; }
+  </style>
+
+  <!-- Baked Default Configuration (Serialized Automatically on GitHub Pages Export) -->
+  <script id="greens-default-config" type="application/json">
+  {
+    "activeTemplateId": "course-enquiry",
+    "branding": {
+      "companyTop": "GREENS",
+      "companyBottom": "TECHNOLOGIES",
+      "logoUrl": "",
+      "heroEyebrow": "INDUSTRY SKILLS  /  EXPERT TRAINERS  /  PLACEMENT SUPPORT",
+      "heroLine1": "No 1 Software Training",
+      "heroLine2": "Institute in Chennai",
+      "heroSubhead": "Practical training. Focused on getting you placed.",
+      "heroBody": "Real-time training from trainers who work in MNCs. Choose from 200+ courses in Full Stack, Data Science, AI, Cloud, DevOps, Testing, Oracle, SAP and more — for freshers and working professionals.",
+      "phone": "+91 89399 15577",
+      "email": "contact@greenstechnologys.com",
+      "headOffice": "19, Balamurugan Garden, Rajiv Gandhi Salai (OMR), Thoraipakkam, Chennai – 600097",
+      "submitText": "Submit Application",
+      "successTitle": "Application Confirmed!",
+      "successMessage": "Thank you for registering with Greens Technologies. Your free career counseling & live demo seat is reserved.",
+      "showHeroCards": true,
+      "showTechStrip": true,
+      "showFloatingAssistant": true,
+      "showFooter": true
+    },
+    "theme": {
+      "presetId": "greens-light-forest",
+      "primary": "#1B3B22",
+      "primaryDark": "#142C19",
+      "accent": "#4A7730",
+      "gold": "#D4AF37",
+      "canvas": "#F7FAF7",
+      "sage": "#EBF2EC"
+    },
+    "security": { "adminPasscode": "greens2026" },
+    "sheets": { "scriptUrl": "", "syncConfig": false },
+    "whatsapp": {
+      "enabled": true,
+      "number": "918939915577",
+      "autoOpen": false,
+      "autoOpenSeconds": 5,
+      "promoCode": "GREENS2026",
+      "promoTitle": "Early Bird Scholarship — Flat 15% Off + Free Live Demo",
+      "promoSubtitle": "Share your Reference ID or Promo Code with our counselor to unlock your fee waiver & complimentary demo batch.",
+      "confirmTemplate": "Hi Greens Technologies! 👋\n\nI just submitted the *{{template_name}}*.\n🆔 Ref ID: *{{ref_id}}*\n👤 Name: {{full_name}}\n📚 Course: {{course}}\n📍 Branch: {{branch}}\n🎟️ Promo Code: *{{promo_code}}*\n\nPlease share the syllabus PDF & next demo schedule!",
+      "shareTemplate": "🚀 I just registered for *{{course}}* at *Greens Technologies* (★ 4.8 Google Rated · 1 Lakh+ Placed)!\n\nUse my referral link for a *Free Live Demo + Referral Discount*:\n👉 {{referral_link}}\n\n🎟️ Promo Code: *{{promo_code}}*"
+    },
+    "brochures": {
+      "enabled": true,
+      "defaultUrl": "DEMO_SYLLABUS",
+      "courses": {
+        "Full Stack Developer": "DEMO_SYLLABUS",
+        "Data Science & AI": "DEMO_SYLLABUS",
+        "Data Engineering": "DEMO_SYLLABUS",
+        "Data Analytics": "DEMO_SYLLABUS",
+        "AWS & Cloud Computing": "DEMO_SYLLABUS",
+        "DevOps & Kubernetes": "DEMO_SYLLABUS",
+        "Artificial Intelligence": "DEMO_SYLLABUS",
+        "Python Programming": "DEMO_SYLLABUS",
+        "Selenium & Software Testing": "DEMO_SYLLABUS",
+        "Power BI & Tableau": "DEMO_SYLLABUS",
+        "Digital Marketing": "DEMO_SYLLABUS",
+        "CCNA Networking": "DEMO_SYLLABUS",
+        "Oracle / SAP / Other": "DEMO_SYLLABUS"
+      }
+    },
+    "templates": [
+      {
+        "id": "course-enquiry",
+        "name": "Course Enquiry",
+        "sheetTab": "Course_Enquiry",
+        "badge": "2026 Admissions Open",
+        "description": "Fill in your details below to receive the course syllabus PDF, fee structure with scholarship offers, and a free live demo session.",
+        "fields": [
+          { "id": "ce_s1", "type": "section", "label": "Personal & Academic Details", "helper": "Provide your active WhatsApp number and email for instant syllabus delivery.", "key": "", "required": false, "placeholder": "", "options": [] },
+          { "id": "ce_name", "type": "text", "label": "Full Name", "helper": "", "key": "full_name", "required": true, "placeholder": "e.g. Karthik Subramanian", "options": [] },
+          { "id": "ce_phone", "type": "phone", "label": "Mobile / WhatsApp Number", "helper": "Used for syllabus PDF, demo link & referral discount.", "key": "phone", "required": true, "placeholder": "9876543210", "options": [] },
+          { "id": "ce_email", "type": "email", "label": "Email Address", "helper": "", "key": "email", "required": true, "placeholder": "you@example.com", "options": [] },
+          { "id": "ce_bg", "type": "radio", "label": "Current Background", "helper": "", "key": "background", "required": true, "placeholder": "", "options": ["Fresher / Graduate", "Working Professional", "College Student", "Career Switch / Gap"] },
+          { "id": "ce_qual", "type": "text", "label": "Highest Qualification", "helper": "", "key": "qualification", "required": false, "placeholder": "e.g. B.E. CSE / B.Tech AI & DS / MCA", "options": [] },
+          { "id": "ce_year", "type": "select", "label": "Passing Year", "helper": "", "key": "passing_year", "required": false, "placeholder": "Select passing year...", "options": ["2028", "2027", "2026", "2025", "2024", "2023", "2022 or earlier"] },
+          { "id": "ce_s2", "type": "section", "label": "Course, Training Mode & Branch", "helper": "Your selected course automatically prepares the matching syllabus PDF.", "key": "", "required": false, "placeholder": "", "options": [] },
+          { "id": "ce_course", "type": "select", "label": "Course Interested In", "helper": "", "key": "course", "required": true, "placeholder": "Select a course...", "options": ["Full Stack Developer", "Data Science & AI", "Data Engineering", "Data Analytics", "AWS & Cloud Computing", "DevOps & Kubernetes", "Artificial Intelligence", "Python Programming", "Selenium & Software Testing", "Power BI & Tableau", "Digital Marketing", "CCNA Networking", "Oracle / SAP / Other"] },
+          { "id": "ce_mode", "type": "radio", "label": "Preferred Training Mode", "helper": "", "key": "training_mode", "required": true, "placeholder": "", "options": ["Classroom", "Live Online", "Video-Based", "Corporate"] },
+          { "id": "ce_branch", "type": "select", "label": "Preferred Branch", "helper": "Choose Live Online or any of our 22 centres.", "key": "branch", "required": true, "placeholder": "Select branch or Live Online...", "options": ["Live Online", "OMR Thoraipakkam", "Adyar", "Tambaram Sanatorium", "West Tambaram", "Navalur", "Velachery", "Porur", "Perumbakkam", "Anna Nagar", "Vadapalani", "T. Nagar", "Mount Road", "Avadi", "Mugalivakkam", "Kolathur", "Ambattur", "Guduvancheri", "Gowriwakkam", "Tiruvottiyur", "Poonamallee", "Trichy", "Salem"] },
+          { "id": "ce_slots", "type": "checkbox", "label": "Preferred Batch Timing", "helper": "Select all slots that suit you.", "key": "batch_timing", "required": false, "placeholder": "", "options": ["Morning (7 AM – 11 AM)", "Afternoon (12 PM – 4 PM)", "Evening (5 PM – 9 PM)", "Weekends Only", "Fast-Track Batch"] },
+          { "id": "ce_org", "type": "text", "label": "College / Company Name", "helper": "", "key": "organization", "required": false, "placeholder": "e.g. Anna University / TCS", "options": [] },
+          { "id": "ce_notes", "type": "textarea", "label": "Additional Notes", "helper": "", "key": "notes", "required": false, "placeholder": "Ask about course fees, placement assistance, or demo timings...", "options": [] }
+        ]
+      },
+      {
+        "id": "free-demo",
+        "name": "Free Demo Workshop",
+        "sheetTab": "Free_Demo",
+        "badge": "Complimentary Live Session",
+        "description": "Book your complimentary live demo class taught by real-time MNC trainers. Get instant joining details and syllabus PDF.",
+        "fields": [
+          { "id": "fd_name", "type": "text", "label": "Full Name", "helper": "", "key": "full_name", "required": true, "placeholder": "Enter your full name", "options": [] },
+          { "id": "fd_phone", "type": "phone", "label": "WhatsApp Number", "helper": "Demo link is sent via WhatsApp.", "key": "phone", "required": true, "placeholder": "9876543210", "options": [] },
+          { "id": "fd_email", "type": "email", "label": "Email Address", "helper": "", "key": "email", "required": true, "placeholder": "you@example.com", "options": [] },
+          { "id": "fd_course", "type": "select", "label": "Course for Free Demo", "helper": "", "key": "course", "required": true, "placeholder": "Select demo course...", "options": ["Full Stack Developer", "Data Science & AI", "Data Engineering", "Data Analytics", "AWS & Cloud Computing", "DevOps & Kubernetes", "Artificial Intelligence", "Python Programming", "Selenium & Software Testing", "Power BI & Tableau", "Digital Marketing", "CCNA Networking", "Oracle / SAP / Other"] },
+          { "id": "fd_date", "type": "date", "label": "Preferred Demo Date", "helper": "", "key": "demo_date", "required": true, "placeholder": "", "options": [] },
+          { "id": "fd_branch", "type": "select", "label": "Preferred Branch / Mode", "helper": "", "key": "branch", "required": true, "placeholder": "Select branch or Live Online...", "options": ["Live Online", "OMR Thoraipakkam", "Adyar", "Tambaram Sanatorium", "West Tambaram", "Navalur", "Velachery", "Porur", "Perumbakkam", "Anna Nagar", "Vadapalani", "T. Nagar", "Mount Road", "Avadi", "Mugalivakkam", "Kolathur", "Ambattur", "Guduvancheri", "Gowriwakkam", "Tiruvottiyur", "Poonamallee", "Trichy", "Salem"] },
+          { "id": "fd_slot", "type": "radio", "label": "Preferred Slot", "helper": "", "key": "batch_timing", "required": true, "placeholder": "", "options": ["Morning (10 AM)", "Afternoon (3 PM)", "Evening (7 PM)", "Weekend Special"] }
+        ]
+      },
+      {
+        "id": "mock-interview",
+        "name": "Mock Interview Registration",
+        "sheetTab": "Mock_Interview",
+        "badge": "Placement Acceleration",
+        "description": "Schedule a 1-on-1 technical & HR mock interview with our MNC hiring panelists from Zoho, TCS, Accenture, and Cognizant.",
+        "fields": [
+          { "id": "mi_name", "type": "text", "label": "Full Name", "helper": "", "key": "full_name", "required": true, "placeholder": "Enter your full name", "options": [] },
+          { "id": "mi_phone", "type": "phone", "label": "WhatsApp Number", "helper": "", "key": "phone", "required": true, "placeholder": "9876543210", "options": [] },
+          { "id": "mi_email", "type": "email", "label": "Email Address", "helper": "", "key": "email", "required": true, "placeholder": "you@example.com", "options": [] },
+          { "id": "mi_course", "type": "select", "label": "Target Role / Course Track", "helper": "", "key": "course", "required": true, "placeholder": "Select target role...", "options": ["Full Stack Developer", "Data Science & AI", "Data Engineering", "Data Analytics", "AWS & Cloud Computing", "DevOps & Kubernetes", "Python Programming", "Selenium & Software Testing", "Power BI & Tableau"] },
+          { "id": "mi_exp", "type": "radio", "label": "Experience Level", "helper": "", "key": "experience", "required": true, "placeholder": "", "options": ["Fresher (0 Yrs)", "Junior (1–2 Yrs)", "Mid-Level (3–5 Yrs)", "Senior (5+ Yrs)"] },
+          { "id": "mi_date", "type": "date", "label": "Preferred Interview Date", "helper": "", "key": "interview_date", "required": true, "placeholder": "", "options": [] },
+          { "id": "mi_resume", "type": "text", "label": "Resume Google Drive Link", "helper": "Optional: share public view link.", "key": "resume_url", "required": false, "placeholder": "https://drive.google.com/file/d/...", "options": [] }
+        ]
+      },
+      {
+        "id": "student-feedback",
+        "name": "Student Feedback",
+        "sheetTab": "Student_Feedback",
+        "badge": "Training Quality Review",
+        "description": "Share your experience to help us uphold our 4.8★ Google Rating and practical training excellence across all 25 centres.",
+        "fields": [
+          { "id": "sf_name", "type": "text", "label": "Student Name", "helper": "", "key": "full_name", "required": true, "placeholder": "Enter your name", "options": [] },
+          { "id": "sf_course", "type": "select", "label": "Course Completed", "helper": "", "key": "course", "required": true, "placeholder": "Select course...", "options": ["Full Stack Developer", "Data Science & AI", "Data Engineering", "Data Analytics", "AWS & Cloud Computing", "DevOps & Kubernetes", "Artificial Intelligence", "Python Programming", "Selenium & Software Testing", "Power BI & Tableau", "Digital Marketing", "CCNA Networking", "Oracle / SAP / Other"] },
+          { "id": "sf_branch", "type": "select", "label": "Branch / Mode", "helper": "", "key": "branch", "required": true, "placeholder": "Select branch...", "options": ["Live Online", "OMR Thoraipakkam", "Adyar", "Tambaram Sanatorium", "West Tambaram", "Navalur", "Velachery", "Porur", "Perumbakkam", "Anna Nagar", "Vadapalani", "T. Nagar", "Mount Road", "Avadi", "Mugalivakkam", "Kolathur", "Ambattur", "Guduvancheri", "Gowriwakkam", "Tiruvottiyur", "Poonamallee", "Trichy", "Salem"] },
+          { "id": "sf_rating", "type": "rating", "label": "Overall Course & Trainer Rating", "helper": "1 (Poor) to 5 (Outstanding)", "key": "overall_rating", "required": true, "placeholder": "", "options": [] },
+          { "id": "sf_rec", "type": "radio", "label": "Would You Recommend Greens Technologies?", "helper": "", "key": "recommend", "required": true, "placeholder": "", "options": ["Definitely Yes!", "Probably Yes", "Not Sure", "No"] },
+          { "id": "sf_notes", "type": "textarea", "label": "Highlights / Suggestions", "helper": "", "key": "suggestions", "required": false, "placeholder": "Share your feedback...", "options": [] }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="min-h-screen flex flex-col antialiased">
+  <div id="appRoot" class="flex-1 flex flex-col"></div>
+
+  <!-- Custom Modal (No native alert/confirm) -->
+  <div id="modalOverlay" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-[2px] flex items-center justify-center p-3 sm:p-4">
+    <div id="modalCard" class="bg-white rounded-2xl border border-gt shadow-2xl w-full max-w-md max-h-[90vh] overflow-y-auto"></div>
+  </div>
+
+  <!-- Toast Notifications -->
+  <div id="toastContainer" class="fixed bottom-4 left-4 sm:left-auto sm:right-20 z-50 flex flex-col gap-2 max-w-[90vw] sm:max-w-sm w-full pointer-events-none"></div>
+
+  <!-- Hidden 1080x1920 Canvas for WhatsApp Status Card -->
+  <canvas id="statusCardCanvas" width="1080" height="1920" class="hidden"></canvas>
+
+  <script>
+    const PRISTINE_HTML_TEMPLATE = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+
+    (function () {
+      'use strict';
+
+      const LS_CFG = 'greens_form_studio_cfg_v5';
+      const LS_RESP = 'greens_form_studio_resp_v5';
+      const LS_DRAFT = 'greens_form_studio_draft_v5';
+      const SS_AUTH = 'greens_form_studio_auth_v5';
+
+      const THEME_PRESETS = [
+        { id: 'greens-light-forest', name: 'Greens Official Light & Forest', primary: '#1B3B22', primaryDark: '#142C19', accent: '#4A7730', gold: '#D4AF37', canvas: '#F7FAF7', sage: '#EBF2EC' },
+        { id: 'executive-emerald-gold', name: 'Executive Emerald & Gold', primary: '#043D2C', primaryDark: '#022A1E', accent: '#0D7A58', gold: '#D4AF37', canvas: '#F5F8F6', sage: '#E6F4EE' },
+        { id: 'clean-corporate-mint', name: 'Clean Corporate Mint', primary: '#14532D', primaryDark: '#0D3B20', accent: '#16A34A', gold: '#CA8A04', canvas: '#F4FBF6', sage: '#E2F5E9' }
+      ];
+
+      const FIELD_TYPES = [
+        ['text', 'Short Text'], ['textarea', 'Paragraph'], ['email', 'Email'], ['phone', 'Mobile / WhatsApp'],
+        ['select', 'Dropdown'], ['radio', 'Single Choice'], ['checkbox', 'Multiple Choice'],
+        ['date', 'Date Picker'], ['rating', 'Star Rating (1–5)'], ['section', 'Section Header']
+      ];
+
+      const WA_VARS = ['{{full_name}}', '{{course}}', '{{branch}}', '{{ref_id}}', '{{promo_code}}', '{{template_name}}', '{{referral_link}}'];
+
+      const TECH_ITEMS = [
+        { name: 'Python', short: 'Py', color: '#3776AB', course: 'Python Programming' },
+        { name: 'Java', short: 'Jv', color: '#EA2D2E', course: 'Full Stack Developer' },
+        { name: 'AWS', short: 'aws', color: '#FF9900', course: 'AWS & Cloud Computing' },
+        { name: 'Azure', short: 'Az', color: '#0078D4', course: 'AWS & Cloud Computing' },
+        { name: 'React', short: 'Re', color: '#087EA4', course: 'Full Stack Developer' },
+        { name: 'Selenium', short: 'Se', color: '#43B02A', course: 'Selenium & Software Testing' },
+        { name: 'Power BI', short: 'BI', color: '#D9A300', course: 'Power BI & Tableau' },
+        { name: 'Docker', short: 'Dk', color: '#2496ED', course: 'DevOps & Kubernetes' },
+        { name: 'MySQL', short: 'SQL', color: '#00758F', course: 'Data Engineering' },
+        { name: 'TensorFlow', short: 'TF', color: '#FF6F00', course: 'Data Science & AI' }
+      ];
+
+      function seedDemoResponses() {
+        const now = Date.now();
+        return [
+          {
+            timestamp: new Date(now).toISOString(), ref_id: 'GT-2026-P4R9', template_id: 'course-enquiry',
+            referred_by: 'GT-2026-K8M2', referral_count: 0, referral_discount_status: 'Not Yet Eligible',
+            full_name: 'Priya Dharshini', phone: '9840123456', email: 'priya.d@example.com',
+            background: 'Fresher / Graduate', course: 'Data Engineering', training_mode: 'Classroom', branch: 'Adyar'
+          },
+          {
+            timestamp: new Date(now - 24 * 3600e3).toISOString(), ref_id: 'GT-2026-K8M2', template_id: 'course-enquiry',
+            referred_by: '', referral_count: 1, referral_discount_status: 'Eligible',
+            full_name: 'Karthik Subramanian', phone: '9840987654', email: 'karthik.s@example.com',
+            background: 'Working Professional', course: 'Full Stack Developer', training_mode: 'Classroom', branch: 'OMR Thoraipakkam'
+          },
+          {
+            timestamp: new Date(now - 48 * 3600e3).toISOString(), ref_id: 'GT-2026-V7N3', template_id: 'free-demo',
+            referred_by: '', referral_count: 0, referral_discount_status: 'Not Yet Eligible',
+            full_name: 'Vigneshwaran S', phone: '9789054321', email: 'vignesh.s@example.com',
+            course: 'AWS & Cloud Computing', branch: 'Live Online', batch_timing: 'Evening (7 PM)'
+          }
+        ];
+      }
+
+      // State
+      const defaultConfig = JSON.parse(document.getElementById('greens-default-config').textContent.trim());
+      let config = loadConfig();
+      let localResponses = loadResponses();
+      let remoteResponses = null;
+      let appMode = 'student'; // 'student' | 'admin' | 'preview'
+      let previewViewport = 'desktop'; // 'desktop' | 'mobile'
+      let isAdminAuth = sessionStorage.getItem(SS_AUTH) === 'true';
+      let activeTab = 'templates';
+      let currentTemplateId = config.activeTemplateId || 'course-enquiry';
+      let builderTemplateId = currentTemplateId;
+      let selectedFieldId = null;
+      let incomingRef = '';
+      let searchQ = '';
+      let lastSubmission = null;
+      let waTimer = null;
+      let assistantOpen = false;
+      let mobileNavOpen = false;
+
+      const appRoot = document.getElementById('appRoot');
+      const modalOverlay = document.getElementById('modalOverlay');
+      const modalCard = document.getElementById('modalCard');
+      const toastContainer = document.getElementById('toastContainer');
+
+      // ==================== HELPERS ====================
+      function loadConfig() {
+        try {
+          const s = JSON.parse(localStorage.getItem(LS_CFG));
+          if (s && s.branding && Array.isArray(s.templates) && s.templates.length) return s;
+        } catch (e) {}
+        return JSON.parse(JSON.stringify(defaultConfig));
+      }
+      function saveConfig() { try { localStorage.setItem(LS_CFG, JSON.stringify(config)); } catch (e) {} }
+      function loadResponses() {
+        try {
+          const s = JSON.parse(localStorage.getItem(LS_RESP));
+          if (Array.isArray(s)) return s;
+        } catch (e) {}
+        const seeded = seedDemoResponses();
+        try { localStorage.setItem(LS_RESP, JSON.stringify(seeded)); } catch (e) {}
+        return seeded;
+      }
+      function saveResponses() { try { localStorage.setItem(LS_RESP, JSON.stringify(localResponses)); } catch (e) {} }
+      function esc(v) {
+        return v == null ? '' : String(v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+      }
+      function slugKey(s) { return String(s || 'field').toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '') || 'field'; }
+      function slugId(s) { return String(s || 'tpl').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'tpl'; }
+      function genRefId() {
+        const ch = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+        let out = '';
+        for (let i = 0; i < 4; i++) out += ch[Math.floor(Math.random() * ch.length)];
+        return `GT-${new Date().getFullYear()}-${out}`;
+      }
+      function getTpl(id) { return config.templates.find(t => t.id === id) || config.templates[0]; }
+      function isSheetLinked() { return Boolean(config.sheets.scriptUrl && config.sheets.scriptUrl.trim().startsWith('https://script.google.com/')); }
+      function baseUrl() { return window.location.href.split('#')[0].split('?')[0]; }
+      function buildFormUrl(tplId, refBy = '') {
+        const p = new URLSearchParams();
+        if (tplId) p.set('form', tplId);
+        if (refBy) p.set('referred_by', refBy);
+        const q = p.toString();
+        return q ? `${baseUrl()}?${q}` : baseUrl();
+      }
+      function parseDriveUrl(url) {
+        if (!url || url === 'DEMO_SYLLABUS') return { isDemo: true, direct: '' };
+        const t = url.trim();
+        const m = t.match(/drive\.google\.com\/file\/d\/([a-zA-Z0-9_-]+)/i)
+          || t.match(/drive\.google\.com\/open\?id=([a-zA-Z0-9_-]+)/i)
+          || t.match(/drive\.google\.com\/uc\?.*id=([a-zA-Z0-9_-]+)/i);
+        return m && m[1] ? { isDemo: false, direct: `https://drive.google.com/uc?export=download&id=${m[1]}` } : { isDemo: false, direct: t };
+      }
+      function getBrochure(course) {
+        if (!config.brochures.enabled) return null;
+        const raw = (course && config.brochures.courses[course]) || config.brochures.defaultUrl;
+        return raw ? { course: course || 'Course', ...parseDriveUrl(raw) } : null;
+      }
+      function downloadBrochure(course) {
+        const info = getBrochure(course);
+        if (!info) return showToast('No brochure configured.', 'info');
+        if (!info.isDemo && info.direct) {
+          window.open(info.direct, '_blank', 'noopener,noreferrer');
+          return showToast(`Downloading ${info.course} Syllabus PDF...`);
+        }
+        const txt = [
+          `GREENS TECHNOLOGIES — OFFICIAL COURSE SYLLABUS (${info.course})`,
+          `================================================================`,
+          `4.8 ★ Google Rating (10,132 Ratings) | 1 Lakh+ Students Placed | 500+ Hiring Partners`,
+          ``,
+          `Module 1: Core Foundations & Real-Time Architecture`,
+          `Module 2: Hands-On MNC Frameworks, Labs & Cloud Workflows`,
+          `Module 3: End-to-End Capstone Project Mentored by MNC Trainers`,
+          `Module 4: Resume Engineering, 1-on-1 Mock Interviews & Placement Drives`,
+          ``,
+          `Admissions & Free Demo: ${config.branding.phone} | ${config.branding.email}`,
+          `Head Office: ${config.branding.headOffice}`,
+          `Note: Demo preview file. Add your Google Drive PDF link in Admin Studio -> Brochures.`
+        ].join('\n');
+        downloadFile(txt, `${slugId(info.course)}-syllabus.txt`, 'text/plain');
+        showToast(`Downloaded ${info.course} Syllabus preview!`);
+      }
+      function fillTpl(str, vars) { return String(str || '').replace(/\{\{(\w+)\}\}/g, (_, k) => vars[k] || '—'); }
+      function applyTheme() {
+        const r = document.documentElement, t = config.theme;
+        r.style.setProperty('--gt-primary', t.primary || '#1B3B22');
+        r.style.setProperty('--gt-primary-dark', t.primaryDark || '#142C19');
+        r.style.setProperty('--gt-accent', t.accent || '#4A7730');
+        r.style.setProperty('--gt-gold', t.gold || '#D4AF37');
+        r.style.setProperty('--gt-canvas', t.canvas || '#F7FAF7');
+        r.style.setProperty('--gt-sage', t.sage || '#EBF2EC');
+      }
+      function showToast(msg, type = 'success') {
+        const cls = type === 'error' ? 'bg-red-700 text-white border-red-400' : 'bg-[#1B3B22] text-white border-[#D4AF37]/70';
+        const el = document.createElement('div');
+        el.className = `pointer-events-auto px-4 py-3 rounded-xl border shadow-xl text-xs sm:text-sm font-medium flex items-center gap-2 ${cls}`;
+        el.innerHTML = `<span class="w-2 h-2 rounded-full shrink-0 ${type === 'error' ? 'bg-white' : 'bg-[#F5D061]'}"></span><span>${esc(msg)}</span>`;
+        toastContainer.appendChild(el);
+        setTimeout(() => { el.style.opacity = '0'; el.style.transition = 'opacity .25s'; setTimeout(() => el.remove(), 260); }, 3000);
+      }
+      function copyText(text, msg = 'Copied to clipboard!') {
+        const ta = document.createElement('textarea');
+        ta.value = text; ta.style.position = 'fixed'; ta.style.left = '-9999px';
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); showToast(msg); } catch (e) { showToast('Copy failed', 'error'); }
+        document.body.removeChild(ta);
+      }
+      function downloadFile(content, filename, mime) {
+        const blob = new Blob([content], { type: mime });
+        const u = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = u; a.download = filename; document.body.appendChild(a); a.click();
+        document.body.removeChild(a); URL.revokeObjectURL(u);
+      }
+
+      // ==================== EXACT CIRCULAR GT EMBLEM & WORDMARK ====================
+      function renderGtSvg(size = 44, uid = 'gt') {
+        const s = `${uid}_${Math.floor(Math.random() * 99999)}`;
+        return `
+          <svg width="${size}" height="${size}" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="shrink-0 block" aria-label="Greens Technologies Logo">
+            <defs>
+              <linearGradient id="gRing_${s}" x1="10%" y1="5%" x2="90%" y2="95%">
+                <stop offset="0%" stop-color="#FFF1A8"/><stop offset="28%" stop-color="#E6B83A"/>
+                <stop offset="52%" stop-color="#9A6B11"/><stop offset="78%" stop-color="#F5D061"/><stop offset="100%" stop-color="#9A6B11"/>
+              </linearGradient>
+              <radialGradient id="gBg_${s}" cx="48%" cy="42%" r="54%">
+                <stop offset="0%" stop-color="#064E3B"/><stop offset="68%" stop-color="#023222"/><stop offset="100%" stop-color="#012619"/>
+              </radialGradient>
+              <linearGradient id="gMono_${s}" x1="15%" y1="10%" x2="88%" y2="90%">
+                <stop offset="0%" stop-color="#C98E1D"/><stop offset="32%" stop-color="#FFF1A8"/>
+                <stop offset="62%" stop-color="#E6B83A"/><stop offset="100%" stop-color="#9A6B11"/>
+              </linearGradient>
+              <filter id="gSh_${s}" x="-15%" y="-15%" width="135%" height="135%">
+                <feDropShadow dx="1.5" dy="3" stdDeviation="2.4" flood-color="#000" flood-opacity="0.5"/>
+              </filter>
+            </defs>
+            <circle cx="100" cy="100" r="97" fill="url(#gRing_${s})"/>
+            <circle cx="100" cy="100" r="88.5" fill="#011810"/>
+            <circle cx="100" cy="100" r="86" fill="url(#gBg_${s})"/>
+            <g filter="url(#gSh_${s})">
+              <path d="M54 50 H136 V65 H69 V111 H118 V97 H133 V126 H54 Z" fill="url(#gMono_${s})"/>
+              <rect x="118" y="96" width="15" height="3.5" fill="#3D2402" fill-opacity="0.65"/>
+              <rect x="95" y="83" width="56" height="14" fill="url(#gMono_${s})"/>
+            </g>
+            <text x="100" y="143" text-anchor="middle" fill="#FFFFFF" font-family="'Plus Jakarta Sans',Arial,sans-serif" font-weight="800" font-size="14.5" letter-spacing="5.5">GREENS</text>
+            <text x="100" y="156" text-anchor="middle" fill="#E6C360" font-family="'Plus Jakarta Sans',Arial,sans-serif" font-weight="600" font-size="7.8" letter-spacing="2.8">TECHNOLOGIES</text>
+          </svg>`;
+      }
+
+      function renderBrandLogo(size = 44, uid = 'lg') {
+        const svg = renderGtSvg(size, uid);
+        const url = (config.branding.logoUrl || '').trim();
+        if (!url) return svg;
+        return `<span class="inline-flex items-center justify-center shrink-0 rounded-full overflow-hidden border border-[#D4AF37] bg-[#012619]" style="width:${size}px;height:${size}px;">
+          <img src="${esc(url)}" alt="Logo" class="w-full h-full object-cover" onerror="this.style.display='none';this.nextElementSibling.style.display='inline-flex';"/>
+          <span style="display:none;" class="inline-flex">${svg}</span>
+        </span>`;
+      }
+
+      function renderWordmark(dark = false, sizeCls = 'text-[17px]') {
+        return `<div class="inline-flex flex-col leading-none select-none">
+          <span class="gt-wm-top ${sizeCls} ${dark ? 'text-white' : 'text-[#18351E]'}">${esc(config.branding.companyTop || 'GREENS')}</span>
+          <span class="gt-wm-bot ${sizeCls} ${dark ? 'text-[#E6C360]' : 'text-[#525E56]'} mt-[2px]">${esc(config.branding.companyBottom || 'TECHNOLOGIES')}</span>
+        </div>`;
+      }
+
+      // ==================== 1080x1920 WHATSAPP STATUS CARD ====================
+      function generateStatusCard({ course = 'Full Stack Developer', refId = 'GT-2026-DEMO', name = 'Student' }) {
+        const c = document.getElementById('statusCardCanvas');
+        const ctx = c.getContext('2d');
+        const W = 1080, H = 1920;
+
+        const bg = ctx.createLinearGradient(0, 0, 0, H);
+        bg.addColorStop(0, '#071F14'); bg.addColorStop(0.5, '#1B3B22'); bg.addColorStop(1, '#0F2A17');
+        ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+
+        const gold = ctx.createLinearGradient(0, 0, W, H);
+        gold.addColorStop(0, '#FFF1A8'); gold.addColorStop(0.35, '#E6B83A'); gold.addColorStop(0.65, '#9A6B11'); gold.addColorStop(1, '#F5D061');
+
+        ctx.strokeStyle = gold; ctx.lineWidth = 7; rr(ctx, 44, 44, W - 88, H - 88, 42); ctx.stroke();
+        ctx.strokeStyle = 'rgba(245,208,97,.4)'; ctx.lineWidth = 2; rr(ctx, 64, 64, W - 128, H - 128, 30); ctx.stroke();
+
+        // Circular GT Emblem
+        const cx = W / 2, cy = 225, rad = 105;
+        ctx.fillStyle = gold; ctx.beginPath(); ctx.arc(cx, cy, rad, 0, Math.PI * 2); ctx.fill();
+        const em = ctx.createRadialGradient(cx, cy - 10, 10, cx, cy, rad - 10);
+        em.addColorStop(0, '#064E3B'); em.addColorStop(1, '#012619');
+        ctx.fillStyle = em; ctx.beginPath(); ctx.arc(cx, cy, rad - 10, 0, Math.PI * 2); ctx.fill();
+        ctx.save(); ctx.translate(cx - 100, cy - 100);
+        ctx.fillStyle = gold;
+        ctx.beginPath();
+        ctx.moveTo(54, 50); ctx.lineTo(136, 50); ctx.lineTo(136, 65); ctx.lineTo(69, 65); ctx.lineTo(69, 111);
+        ctx.lineTo(118, 111); ctx.lineTo(118, 97); ctx.lineTo(133, 97); ctx.lineTo(133, 126); ctx.lineTo(54, 126);
+        ctx.closePath(); ctx.fill();
+        ctx.fillRect(95, 83, 56, 14);
+        ctx.fillStyle = '#FFF'; ctx.font = '800 15px "Plus Jakarta Sans",sans-serif'; ctx.textAlign = 'center';
+        ctx.fillText('G R E E N S', 100, 145);
+        ctx.fillStyle = '#E6C360'; ctx.font = '600 9px "Plus Jakarta Sans",sans-serif';
+        ctx.fillText('T E C H N O L O G I E S', 100, 159);
+        ctx.restore();
+
+        ctx.textAlign = 'center';
+        ctx.fillStyle = '#FFF'; ctx.font = '800 44px "Plus Jakarta Sans",sans-serif';
+        ctx.fillText((config.branding.companyTop || 'GREENS').split('').join(' '), W / 2, 395);
+        ctx.fillStyle = '#E6C360'; ctx.font = '600 22px "Plus Jakarta Sans",sans-serif';
+        ctx.fillText((config.branding.companyBottom || 'TECHNOLOGIES').split('').join(' '), W / 2, 434);
+
+        // Verified Badge
+        ctx.fillStyle = 'rgba(245,208,97,.15)'; rr(ctx, 165, 468, W - 330, 64, 32); ctx.fill();
+        ctx.strokeStyle = '#D4AF37'; ctx.lineWidth = 2; rr(ctx, 165, 468, W - 330, 64, 32); ctx.stroke();
+        ctx.fillStyle = '#FFF1A8'; ctx.font = '700 26px "Plus Jakarta Sans",sans-serif';
+        ctx.fillText('4.8 ★ Google Rating  •  1 Lakh+ Placed', W / 2, 510);
+
+        // White Card
+        ctx.fillStyle = '#FFFFFF'; rr(ctx, 96, 580, W - 192, 990, 40); ctx.fill();
+        ctx.fillStyle = gold; rr(ctx, 96, 580, W - 192, 16, 8); ctx.fill();
+
+        ctx.fillStyle = '#1B3B22'; ctx.font = '800 48px "Plus Jakarta Sans",sans-serif';
+        ctx.fillText('Admission Seat Reserved!', W / 2, 710);
+        ctx.fillStyle = '#525E56'; ctx.font = '500 28px "Plus Jakarta Sans",sans-serif';
+        ctx.fillText('Upgrading my career with', W / 2, 766);
+
+        ctx.fillStyle = '#EBF2EC'; rr(ctx, 150, 810, W - 300, 126, 24); ctx.fill();
+        ctx.fillStyle = '#1B3B22'; ctx.font = '800 38px "Plus Jakarta Sans",sans-serif';
+        ctx.fillText(String(course).slice(0, 30), W / 2, 886);
+
+        ctx.fillStyle = '#FDF8E7'; rr(ctx, 150, 980, W - 300, 220, 24); ctx.fill();
+        ctx.strokeStyle = '#D4AF37'; ctx.lineWidth = 3; rr(ctx, 150, 980, W - 300, 220, 24); ctx.stroke();
+        ctx.fillStyle = '#9A6B11'; ctx.font = '800 24px "Plus Jakarta Sans",sans-serif';
+        ctx.fillText('SCHOLARSHIP PROMO CODE', W / 2, 1040);
+        ctx.fillStyle = '#1B3B22'; ctx.font = '800 58px monospace';
+        ctx.fillText(config.whatsapp.promoCode || 'GREENS2026', W / 2, 1122);
+        ctx.fillStyle = '#525E56'; ctx.font = '600 24px "Plus Jakarta Sans",sans-serif';
+        ctx.fillText('Flat 15% Off + Free Live Demo Session', W / 2, 1175);
+
+        ctx.fillStyle = '#525E56'; ctx.font = '700 24px "Plus Jakarta Sans",sans-serif';
+        ctx.fillText('MY PERSONAL REFERRAL ID', W / 2, 1295);
+        ctx.fillStyle = '#4A7730'; ctx.font = '800 50px monospace';
+        ctx.fillText(refId, W / 2, 1365);
+        ctx.fillStyle = '#525E56'; ctx.font = '500 25px "Plus Jakarta Sans",sans-serif';
+        ctx.fillText(`Shared by ${String(name).slice(0, 24)} · Ask me for my link!`, W / 2, 1435);
+
+        ctx.fillStyle = '#FFF1A8'; ctx.font = '700 30px "Plus Jakarta Sans",sans-serif';
+        ctx.fillText(`Call / WhatsApp: ${config.branding.phone}`, W / 2, 1690);
+        ctx.fillStyle = 'rgba(255,255,255,.85)'; ctx.font = '500 26px "Plus Jakarta Sans",sans-serif';
+        ctx.fillText('www.greenstechnologys.com  ·  25 Centres', W / 2, 1750);
+
+        const a = document.createElement('a');
+        a.href = c.toDataURL('image/png');
+        a.download = `greens-status-${refId}.png`;
+        document.body.appendChild(a); a.click(); document.body.removeChild(a);
+        showToast('1080×1920 WhatsApp Status Card downloaded!');
+      }
+      function rr(ctx, x, y, w, h, r) {
+        ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r);
+        ctx.arcTo(x + w, y + h, x, y + h, r); ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath();
+      }
+
+      // ==================== MODALS ====================
+      function openModal(html, maxW = 'max-w-md') {
+        modalCard.className = `bg-white rounded-2xl border border-gt shadow-2xl w-full ${maxW} max-h-[90vh] overflow-y-auto`;
+        modalCard.innerHTML = html;
+        modalOverlay.classList.remove('hidden');
+      }
+      function closeModal() { modalOverlay.classList.add('hidden'); modalCard.innerHTML = ''; }
+      modalOverlay.addEventListener('click', e => { if (e.target === modalOverlay) closeModal(); });
+
+      function openConfirm({ title, message, confirmText = 'Confirm', danger = false, onConfirm }) {
+        openModal(`
+          <div class="h-1.5 grad-top-accent"></div>
+          <div class="p-6">
+            <h3 class="font-bold text-lg text-[#112217]">${esc(title)}</h3>
+            <p class="text-sm text-[#4B5B51] mt-2">${esc(message)}</p>
+            <div class="mt-6 flex justify-end gap-2.5">
+              <button type="button" id="mCancel" class="touch-btn px-4 py-2 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-100">Cancel</button>
+              <button type="button" id="mOk" class="touch-btn px-5 py-2 rounded-xl text-sm font-semibold text-white ${danger ? 'bg-red-600 hover:bg-red-700' : 'bg-gt-primary'}">${esc(confirmText)}</button>
+            </div>
+          </div>
+        `);
+        document.getElementById('mCancel').onclick = closeModal;
+        document.getElementById('mOk').onclick = () => { closeModal(); if (onConfirm) onConfirm(); };
+      }
+
+      function openAdminLogin() {
+        openModal(`
+          <div class="h-1.5 grad-top-accent"></div>
+          <form id="admLoginForm" class="p-6">
+            <div class="flex items-center gap-3 mb-4">
+              ${renderBrandLogo(44, 'lgn')}
+              <div><h3 class="font-bold text-lg text-[#18351E]">Admin Studio</h3><p class="text-xs text-[#525E56]">Manage templates, branding, brochures &amp; Google Sheets</p></div>
+            </div>
+            <label class="block text-xs font-semibold text-[#18351E] mb-1.5">Passcode</label>
+            <input type="password" id="admPass" placeholder="Enter passcode..." class="gt-input w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm" required />
+            <p id="admErr" class="hidden text-xs text-red-600 mt-1.5 font-medium">Incorrect passcode.</p>
+            <p class="text-[11px] text-slate-400 mt-2">Default passcode: <code class="bg-slate-100 text-slate-700 px-1.5 py-0.5 rounded font-mono">greens2026</code></p>
+            <div class="mt-5 flex justify-end gap-2">
+              <button type="button" id="admCancel" class="touch-btn px-4 py-2 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-100">Cancel</button>
+              <button type="submit" class="touch-btn px-5 py-2 rounded-xl text-sm font-semibold text-white bg-gt-primary">Unlock Studio</button>
+            </div>
+          </form>
+        `);
+        const inp = document.getElementById('admPass'); inp.focus();
+        document.getElementById('admCancel').onclick = () => {
+          closeModal();
+          if (window.location.hash === '#admin') history.replaceState(null, '', window.location.pathname + window.location.search);
+        };
+        document.getElementById('admLoginForm').onsubmit = e => {
+          e.preventDefault();
+          if (inp.value.trim() === (config.security.adminPasscode || 'greens2026')) {
+            isAdminAuth = true; sessionStorage.setItem(SS_AUTH, 'true'); closeModal();
+            appMode = 'admin'; renderApp(); showToast('Welcome to Greens Admin Studio!');
+          } else {
+            document.getElementById('admErr').classList.remove('hidden'); inp.select();
+          }
+        };
+      }
+
+      // ==================== STUDENT PAGE HTML ====================
+      function scrollToForm(course = '', focusBranch = false) {
+        const el = document.getElementById('enquiry-form');
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        setTimeout(() => {
+          if (course) {
+            const sel = document.querySelector('select[data-col-key="course"]');
+            if (sel) { sel.value = course; sel.dispatchEvent(new Event('change', { bubbles: true })); showToast(`Selected: ${course}`); }
+          }
+          if (focusBranch) {
+            const bSel = document.querySelector('select[data-col-key="branch"]');
+            if (bSel) { bSel.scrollIntoView({ behavior: 'smooth', block: 'center' }); bSel.focus({ preventScroll: true }); }
+          }
+        }, 300);
+      }
+
+      function renderStudentPageHtml(tpl, isMob = false) {
+        const b = config.branding;
+        const waNum = (config.whatsapp.number || '918939915577').replace(/\D/g, '');
+        const cleanPhone = (b.phone || '+91 89399 15577').replace(/\s+/g, '');
+
+        const navbar = `
+          <header class="sticky top-0 z-40 bg-white border-b border-gt">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 h-[70px] flex items-center justify-between gap-3">
+              <a href="#top" class="flex items-center gap-2.5 shrink-0">
+                ${renderBrandLogo(44, 'nav')}
+                ${renderWordmark(false, isMob ? 'text-[15px]' : 'text-[17px]')}
+              </a>
+
+              ${!isMob ? `
+                <nav class="hidden lg:flex items-center gap-7 text-[14px] font-medium text-[#1E2E20]">
+                  <button type="button" data-nav="form" class="hover:text-[#4A7730] transition">Enquiry Form</button>
+                  <button type="button" data-nav="courses" class="hover:text-[#4A7730] transition">Courses</button>
+                  <button type="button" data-nav="centres" class="hover:text-[#4A7730] transition">25 Centres</button>
+                  <button type="button" data-nav="admin" class="hover:text-[#4A7730] transition">Admin Studio</button>
+                </nav>
+              ` : ''}
+
+              <div class="flex items-center gap-2">
+                <button type="button" id="navDemoBtn" class="bg-gt-primary text-white font-semibold text-xs sm:text-[13.5px] px-3.5 sm:px-5 py-2.5 rounded-[10px] transition whitespace-nowrap">
+                  Book Free Demo
+                </button>
+                ${appMode === 'student' ? `
+                  <button type="button" id="topAdminBtn" title="Admin Studio" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2.5 rounded-[10px] border border-gt text-[#525E56] hover:text-[#18351E] hover:bg-[#F7FAF7] text-xs font-semibold transition">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+                    <span class="hidden sm:inline">Admin</span>
+                  </button>
+                ` : ''}
+                <button type="button" id="mobMenuBtn" aria-label="Menu" class="${isMob ? 'inline-flex' : 'lg:hidden inline-flex'} items-center justify-center w-10 h-10 rounded-lg border border-gt text-[#18351E]">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="${mobileNavOpen ? 'M6 18L18 6M6 6l12 12' : 'M4 6h16M4 12h16M4 18h16'}"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- Mobile Drawer -->
+            <div id="mobMenuDrawer" class="${mobileNavOpen ? '' : 'hidden'} ${isMob ? '' : 'lg:hidden'} border-t border-gt bg-white px-4 py-2.5 space-y-1 shadow-md">
+              <button type="button" data-nav="form" class="touch-btn w-full text-left px-3 py-2 rounded-lg text-sm font-medium text-[#1E2E20] hover:bg-[#EBF2EC]">Enquiry Form</button>
+              <button type="button" data-nav="courses" class="touch-btn w-full text-left px-3 py-2 rounded-lg text-sm font-medium text-[#1E2E20] hover:bg-[#EBF2EC]">Courses</button>
+              <button type="button" data-nav="centres" class="touch-btn w-full text-left px-3 py-2 rounded-lg text-sm font-medium text-[#1E2E20] hover:bg-[#EBF2EC]">25 Centres</button>
+              <button type="button" data-nav="admin" class="touch-btn w-full text-left px-3 py-2 rounded-lg text-sm font-medium text-[#1E2E20] hover:bg-[#EBF2EC]">Admin Studio</button>
+            </div>
+
+            <!-- Slim 3px Sticky Completion Progress Bar -->
+            <div class="h-[3px] w-full bg-[#EBF2EC] overflow-hidden">
+              <div id="progressFill" class="h-full grad-progress transition-all duration-300" style="width:0%;"></div>
+            </div>
+          </header>
+        `;
+
+        const hero = !lastSubmission ? `
+          <section id="top" class="pt-7 sm:pt-10 pb-6 sm:pb-9 px-4 sm:px-6">
+            <div class="max-w-[1240px] mx-auto">
+              <div class="grid grid-cols-1 ${isMob ? '' : 'lg:grid-cols-[260px_1fr_260px]'} gap-5 lg:gap-6 items-center">
+
+                ${b.showHeroCards ? `
+                  <!-- LEFT FLOATING WHITE CARD -->
+                  <div class="${isMob ? 'order-2' : 'order-2 lg:order-1'} bg-white rounded-[18px] border border-[#E6EEE8] shadow-[0_8px_28px_rgba(27,59,34,0.04)] p-5">
+                    <div class="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#6B776D] pb-3 border-b border-[#EFF3F0]">WHY GREENS TECHNOLOGIES</div>
+                    <div class="grid grid-cols-2 gap-x-3 gap-y-4 py-4">
+                      <div class="flex items-start gap-2"><span class="w-7 h-7 rounded-lg bg-[#F7FAF7] border border-gt flex items-center justify-center shrink-0 text-xs">🏢</span><div class="text-[11px] leading-snug"><div class="font-bold text-[#18351E]">500+</div><div class="text-[#525E56]">Hiring Partners</div></div></div>
+                      <div class="flex items-start gap-2"><span class="w-7 h-7 rounded-lg bg-[#F7FAF7] border border-gt flex items-center justify-center shrink-0 text-xs">📚</span><div class="text-[11px] leading-snug"><div class="font-bold text-[#18351E]">200+ Courses</div><div class="text-[#525E56]">Trainers from MNCs</div></div></div>
+                      <div class="flex items-start gap-2"><span class="w-7 h-7 rounded-lg bg-[#F7FAF7] border border-gt flex items-center justify-center shrink-0 text-xs">🎧</span><div class="text-[11px] leading-snug"><div class="font-bold text-[#18351E]">100%</div><div class="text-[#525E56]">Lifetime Support</div></div></div>
+                      <div class="flex items-start gap-2"><span class="w-7 h-7 rounded-lg bg-[#F7FAF7] border border-gt flex items-center justify-center shrink-0 text-xs">🌐</span><div class="text-[11px] leading-snug"><div class="font-bold text-[#18351E]">Tamil &amp; English</div><div class="text-[#525E56]">Training</div></div></div>
+                    </div>
+                    <button type="button" id="heroCentresBtn" class="w-full pt-3 border-t border-[#EFF3F0] flex items-center justify-between text-xs font-semibold text-[#18351E] hover:text-[#4A7730] transition">
+                      <span><strong>25 Centres</strong> <span class="font-normal text-[#525E56]">near you</span></span><span>&rarr;</span>
+                    </button>
+                  </div>
+                ` : '<div></div>'}
+
+                <!-- CENTER HERO COLUMN -->
+                <div class="${isMob ? 'order-1' : 'order-1 lg:order-2'} text-center px-1 sm:px-4">
+                  <div class="text-[10.5px] sm:text-[11px] font-semibold uppercase tracking-[0.16em] text-[#738075] mb-3">${esc(b.heroEyebrow)}</div>
+                  <h1 class="leading-[1.12] tracking-tight">
+                    <span class="block font-bold text-[30px] sm:text-[42px] xl:text-[46px] text-[#112217]">${esc(b.heroLine1)}</span>
+                    <span class="block font-serifItalic italic font-medium text-[34px] sm:text-[46px] xl:text-[50px] text-gt-accent mt-0.5">${esc(b.heroLine2)}</span>
+                  </h1>
+                  <p class="font-bold text-[14px] sm:text-[15.5px] text-[#112217] mt-3.5">${esc(b.heroSubhead)}</p>
+                  <p class="text-[13.5px] sm:text-[14.5px] text-[#4B5B51] mt-2 max-w-xl mx-auto leading-relaxed">${esc(b.heroBody)}</p>
+                  <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+                    <button type="button" id="heroStartBtn" class="touch-btn inline-flex items-center gap-2 px-7 py-3 rounded-full bg-[#18361F] hover:bg-[#102615] text-white font-semibold text-sm shadow-sm transition">
+                      <span>Start Application</span><span>&rarr;</span>
+                    </button>
+                    <button type="button" id="heroDemoBtn" class="touch-btn inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gt-sage hover:bg-[#DCE9DF] text-[#18361F] font-semibold text-sm border border-[#D4E3D7] transition">
+                      <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 2C6.504 2 2 6.477 2 11.98c0 1.76.462 3.478 1.339 4.996L2 22l5.169-1.353A10.02 10.02 0 0012.031 22c5.526 0 10.03-4.478 10.03-10.02C22.061 6.477 17.557 2 12.031 2zm5.845 14.132c-.246.69-1.433 1.32-1.99 1.404-.51.077-1.17.109-1.886-.118-.434-.138-.993-.323-1.709-.632-3.005-1.298-4.968-4.332-5.118-4.532-.15-.2-1.222-1.625-1.222-3.1 0-1.474.773-2.199 1.047-2.499.274-.3.599-.375.799-.375.2 0 .4.002.574.01.184.009.431-.07.674.514.249.6.849 2.075.924 2.225.075.15.125.325.025.525-.1.2-.15.325-.3.5-.15.175-.315.39-.45.525-.15.15-.306.312-.131.612.175.3.777 1.281 1.668 2.075 1.147 1.022 2.114 1.339 2.414 1.489.3.15.475.125.65-.075.175-.2.749-.875.949-1.175.2-.3.4-.25.674-.15.275.1 1.747.825 2.047.975.3.15.5.225.574.35.075.125.075.725-.171 1.415z"/></svg>
+                      <span>Book a Free Demo</span>
+                    </button>
+                  </div>
+                </div>
+
+                ${b.showHeroCards ? `
+                  <!-- RIGHT FLOATING WHITE CARD -->
+                  <div class="${isMob ? 'order-3' : 'order-3 lg:order-3'} bg-white rounded-[18px] border border-[#E6EEE8] shadow-[0_8px_28px_rgba(27,59,34,0.04)] p-5">
+                    <div class="flex items-center gap-3 pb-3.5 border-b border-[#EFF3F0]">
+                      <svg class="w-8 h-8 shrink-0" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+                      <div>
+                        <div class="flex items-center gap-1.5"><span class="font-extrabold text-[15px] text-[#112217]">4.8</span><span class="text-[#F5A623] text-xs">★★★★★</span></div>
+                        <div class="text-xs font-medium text-[#4B5B51]">Google Rating</div>
+                        <div class="text-[11px] text-[#738075]">10,132 Ratings</div>
+                      </div>
+                    </div>
+                    <div class="flex items-center gap-3 py-3.5 border-b border-[#EFF3F0]">
+                      <div class="flex -space-x-2 shrink-0">
+                        <span class="w-8 h-8 rounded-full bg-[#1B3B22] text-[#F5D061] border-2 border-white flex items-center justify-center text-[10px] font-bold">SK</span>
+                        <span class="w-8 h-8 rounded-full bg-[#4A7730] text-white border-2 border-white flex items-center justify-center text-[10px] font-bold">PD</span>
+                        <span class="w-8 h-8 rounded-full bg-[#064E3B] text-[#FFF1A8] border-2 border-white flex items-center justify-center text-[10px] font-bold">AR</span>
+                      </div>
+                      <div><div class="font-bold text-xs text-[#112217]">1 Lakh+ Students</div><div class="text-[11px] text-[#525E56]">Trained &amp; Placed</div></div>
+                    </div>
+                    <div class="pt-3.5">
+                      <div class="text-[11px] text-[#6B776D] mb-2">Our students work at</div>
+                      <div class="flex flex-wrap gap-1.5">
+                        <span class="px-2.5 py-1 rounded-full bg-[#F7FAF7] border border-gt text-[11px] font-bold text-[#1E2E20]">Zoho</span>
+                        <span class="px-2.5 py-1 rounded-full bg-[#F7FAF7] border border-gt text-[11px] font-bold text-[#1E2E20]">TCS</span>
+                        <span class="px-2.5 py-1 rounded-full bg-[#F7FAF7] border border-gt text-[11px] font-bold text-[#1E2E20]">Accenture</span>
+                        <span class="px-2.5 py-1 rounded-full bg-[#F7FAF7] border border-gt text-[11px] font-bold text-[#1E2E20]">Cognizant</span>
+                        <span class="px-1.5 py-1 text-[11px] font-semibold text-[#525E56]">+ more</span>
+                      </div>
+                    </div>
+                  </div>
+                ` : '<div></div>'}
+              </div>
+
+              ${b.showTechStrip ? `
+                <!-- TECHNOLOGY ICON STRIP -->
+                <div class="mt-8 overflow-x-auto no-scrollbar py-2">
+                  <div class="flex items-center justify-start sm:justify-center gap-3.5 min-w-max px-2">
+                    ${TECH_ITEMS.map(it => `
+                      <button type="button" data-tech-course="${esc(it.course)}" class="tech-btn group flex flex-col items-center gap-1.5">
+                        <span class="w-[52px] h-[52px] rounded-full bg-white border border-gt shadow-xs flex items-center justify-center group-hover:-translate-y-0.5 group-hover:border-[#4A7730] transition">
+                          <span class="font-extrabold text-xs" style="color:${it.color};">${esc(it.short)}</span>
+                        </span>
+                        <span class="text-[10.5px] font-medium text-[#525E56] group-hover:text-[#18351E]">${esc(it.name)}</span>
+                      </button>
+                    `).join('')}
+                  </div>
+                </div>
+              ` : ''}
+            </div>
+          </section>
+        ` : '';
+
+        const floating = b.showFloatingAssistant ? `
+          <div class="${isMob ? 'sticky bottom-3 float-right mr-3 z-30' : 'fixed bottom-4 right-4 z-40'} flex flex-col items-end gap-3">
+            <div id="astPop" class="${assistantOpen ? '' : 'hidden'} w-72 bg-white rounded-2xl border border-gt shadow-2xl overflow-hidden">
+              <div class="bg-[#18361F] text-white px-4 py-3 flex items-center justify-between">
+                <div class="flex items-center gap-2.5">${renderBrandLogo(32, 'ast')}<div><div class="font-bold text-xs">Greens Course Assistant</div><div class="text-[10px] text-emerald-200">Online · Replies fast</div></div></div>
+                <button type="button" id="astClose" class="text-emerald-200 hover:text-white text-xl leading-none">&times;</button>
+              </div>
+              <div class="p-3 space-y-2 bg-[#F7FAF7]">
+                <a href="tel:${esc(cleanPhone)}" class="touch-btn flex items-center gap-2.5 px-3 py-2 rounded-xl bg-white border border-gt text-xs font-semibold text-[#18351E]">📞 Call ${esc(b.phone)}</a>
+                <a href="https://wa.me/${esc(waNum)}?text=${encodeURIComponent('Hi Greens Technologies! I would like course details.')}" target="_blank" rel="noopener noreferrer" class="touch-btn flex items-center gap-2.5 px-3 py-2 rounded-xl bg-white border border-gt text-xs font-semibold text-[#18351E]">💬 WhatsApp Counselor</a>
+                <button type="button" id="astJump" class="touch-btn w-full text-left flex items-center gap-2.5 px-3 py-2 rounded-xl bg-gt-sage border border-[#D4E3D7] text-xs font-bold text-[#18351E]">📝 Jump to Enquiry Form</button>
+              </div>
+            </div>
+            <button type="button" id="astToggle" aria-label="Course Assistant" class="relative w-[52px] h-[52px] rounded-full bg-[#18361F] hover:bg-[#102615] text-white shadow-xl flex items-center justify-center transition">
+              <span class="absolute top-1 right-1 w-3 h-3 rounded-full bg-[#22C55E] border-2 border-[#18361F]"></span>
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg>
+            </button>
+            <a href="https://wa.me/${esc(waNum)}?text=${encodeURIComponent('Hi Greens Technologies! I would like to book a Free Demo.')}" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="w-[52px] h-[52px] rounded-full bg-[#25D366] hover:bg-[#1EBE5D] text-white shadow-xl flex items-center justify-center transition">
+              <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24"><path d="M12.031 2C6.504 2 2 6.477 2 11.98c0 1.76.462 3.478 1.339 4.996L2 22l5.169-1.353A10.02 10.02 0 0012.031 22c5.526 0 10.03-4.478 10.03-10.02C22.061 6.477 17.557 2 12.031 2zm5.845 14.132c-.246.69-1.433 1.32-1.99 1.404-.51.077-1.17.109-1.886-.118-.434-.138-.993-.323-1.709-.632-3.005-1.298-4.968-4.332-5.118-4.532-.15-.2-1.222-1.625-1.222-3.1 0-1.474.773-2.199 1.047-2.499.274-.3.599-.375.799-.375.2 0 .4.002.574.01.184.009.431-.07.674.514.249.6.849 2.075.924 2.225.075.15.125.325.025.525-.1.2-.15.325-.3.5-.15.175-.315.39-.45.525-.15.15-.306.312-.131.612.175.3.777 1.281 1.668 2.075 1.147 1.022 2.114 1.339 2.414 1.489.3.15.475.125.65-.075.175-.2.749-.875.949-1.175.2-.3.4-.25.674-.15.275.1 1.747.825 2.047.975.3.15.5.225.574.35.075.125.075.725-.171 1.415z"/></svg>
+            </a>
+          </div>
+        ` : '';
+
+        const footer = b.showFooter ? `
+          <footer class="mt-10 bg-white border-t border-gt pb-24 sm:pb-8">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 py-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div class="flex items-start gap-3">
+                ${renderBrandLogo(42, 'ftr')}
+                <div>
+                  ${renderWordmark(false, 'text-sm')}
+                  <p class="text-xs text-[#525E56] mt-1.5 max-w-md">${esc(b.headOffice)}</p>
+                </div>
+              </div>
+              <div class="text-xs text-[#525E56] sm:text-right space-y-1">
+                <div class="font-bold text-[#18351E]">${esc(b.phone)} · ${esc(b.email)}</div>
+                <div>&copy; 2026 greenstechnologys.com. All Rights Reserved.</div>
+              </div>
+            </div>
+          </footer>
+        ` : '<div class="h-20"></div>';
+
+        return `
+          ${navbar}
+          ${hero}
+          <main id="enquiry-form" class="flex-1 w-full max-w-[760px] mx-auto px-3 sm:px-4 py-5 sm:py-8 scroll-mt-20">
+            ${lastSubmission ? renderConfirmation() : renderFormBody(tpl)}
+          </main>
+          ${footer}
+          ${floating}
+        `;
+      }
+
+      function renderFormBody(tpl) {
+        const refBanner = incomingRef ? `
+          <div class="mb-4 bg-[#FDF8E7] border-2 border-[#D4AF37] rounded-2xl px-4 py-3 text-xs sm:text-sm text-[#18351E] flex items-center gap-3">
+            <span class="w-9 h-9 rounded-full bg-[#1B3B22] text-[#F5D061] flex items-center justify-center shrink-0">🎁</span>
+            <div><strong>Referral Discount Unlocked!</strong> Invited by <code class="font-mono font-bold bg-white px-1.5 py-0.5 rounded border border-[#D4AF37]">${esc(incomingRef)}</code>.</div>
+          </div>
+        ` : '';
+
+        const tplTabs = `
+          <div class="mb-4 flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+            ${config.templates.map(t => `
+              <button type="button" data-tpl-switch="${esc(t.id)}" class="tpl-switch-btn shrink-0 px-3.5 py-2 rounded-full text-xs font-bold border transition ${t.id === tpl.id ? 'bg-gt-primary text-white border-[#1B3B22]' : 'bg-white text-[#4B5B51] border-gt hover:bg-gt-sage'}">
+                ${esc(t.name)}
+              </button>
+            `).join('')}
+          </div>
+        `;
+
+        let qNum = 0;
+        const fieldsHtml = tpl.fields.map(f => {
+          if (f.type === 'section') {
+            return `<div class="pt-2"><div class="rounded-xl bg-[#1B3B22] text-white px-4 py-3 border-l-4 border-[#D4AF37]"><h3 class="font-bold text-sm">${esc(f.label)}</h3>${f.helper ? `<p class="text-xs text-emerald-100/85 mt-0.5">${esc(f.helper)}</p>` : ''}</div></div>`;
+          }
+          qNum++;
+          return `
+            <div class="q-card p-4 sm:p-6 shadow-[0_2px_8px_rgba(27,59,34,.03)]" data-fid="${esc(f.id)}">
+              <label class="block font-semibold text-[15px] text-[#112217] mb-1">
+                ${qNum}. ${esc(f.label)} ${f.required ? '<span class="text-red-600">*</span>' : '<span class="text-xs font-normal text-slate-400">(Optional)</span>'}
+              </label>
+              ${f.helper ? `<p class="text-xs text-[#525E56] mb-2.5">${esc(f.helper)}</p>` : '<div class="mb-2"></div>'}
+              ${renderInput(f)}
+              <p class="err-msg hidden text-xs text-red-600 font-semibold mt-2"></p>
+            </div>
+          `;
+        }).join('');
+
+        return `
+          ${refBanner}
+          ${tplTabs}
+          <section class="bg-white rounded-[14px] border border-[#E2EAE4] shadow-xs overflow-hidden mb-4">
+            <div class="h-2 grad-top-accent"></div>
+            <div class="p-5 sm:p-7">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full text-[11px] font-bold bg-gt-sage text-[#18351E]">★ ${esc(tpl.badge || 'Greens Technologies')}</span>
+                <span id="progressText" class="text-xs font-bold text-[#4A7730]">0% completed</span>
+              </div>
+              <h2 class="font-extrabold text-2xl sm:text-[26px] text-[#112217]">${esc(tpl.name)}</h2>
+              <p class="text-sm text-[#4B5B51] mt-1.5 leading-relaxed">${esc(tpl.description)}</p>
+              <p class="text-xs text-red-600 font-medium mt-3">* Indicates required question</p>
+            </div>
+          </section>
+
+          <form id="studentForm" novalidate class="space-y-4">
+            ${fieldsHtml}
+            <div class="flex flex-col-reverse sm:flex-row sm:items-center justify-between gap-3 pt-2">
+              <div class="flex items-center gap-3">
+                <button type="button" id="clearFormBtn" class="touch-btn text-sm font-semibold text-[#525E56] hover:text-[#18351E] px-3 py-2 rounded-xl hover:bg-white transition">Clear Form</button>
+                <span class="text-[11px] font-semibold px-2.5 py-1 rounded-full ${isSheetLinked() ? 'bg-gt-sage text-[#18351E]' : 'bg-[#FDF8E7] text-[#9A6B11]'}">
+                  ${isSheetLinked() ? '● Google Sheets Live' : '● Demo Mode'}
+                </span>
+              </div>
+              <button type="submit" id="submitBtn" class="touch-btn bg-gt-primary text-white font-bold text-sm sm:text-base px-8 py-3 rounded-xl shadow-md transition disabled:opacity-60">
+                ${esc(config.branding.submitText || 'Submit Application')}
+              </button>
+            </div>
+          </form>
+        `;
+      }
+
+      function renderInput(f) {
+        const id = `inp_${esc(f.id)}`, ph = esc(f.placeholder || ''), ck = esc(f.key || slugKey(f.label));
+        if (f.type === 'text' || f.type === 'email' || f.type === 'date') {
+          return `<input type="${f.type}" id="${id}" data-col-key="${ck}" placeholder="${ph}" class="gt-input w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-[#112217]"/>`;
+        }
+        if (f.type === 'phone') {
+          return `<div class="flex rounded-xl border border-slate-300 focus-within:border-[#1B3B22] overflow-hidden"><span class="inline-flex items-center px-3 bg-[#F7FAF7] border-r border-slate-300 text-xs font-bold text-[#18351E]">+91</span><input type="tel" id="${id}" data-col-key="${ck}" inputmode="tel" placeholder="${ph || '9876543210'}" class="w-full px-3.5 py-2.5 focus:outline-none"/></div>`;
+        }
+        if (f.type === 'textarea') {
+          return `<textarea id="${id}" data-col-key="${ck}" rows="3" placeholder="${ph}" class="gt-input w-full rounded-xl border border-slate-300 px-3.5 py-2.5 resize-y"></textarea>`;
+        }
+        if (f.type === 'select') {
+          return `<select id="${id}" data-col-key="${ck}" class="gt-input w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5"><option value="">${ph || 'Select...'}</option>${(f.options || []).map(o => `<option value="${esc(o)}">${esc(o)}</option>`).join('')}</select>`;
+        }
+        if (f.type === 'radio') {
+          return `<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${(f.options || []).map((o, i) => `<div><input type="radio" id="${id}_${i}" name="${id}" value="${esc(o)}" data-col-key="${ck}" class="sr-only chip-input"/><label for="${id}_${i}" class="chip-label touch-btn flex items-center gap-2 px-3.5 py-2.5 rounded-xl border border-gt bg-[#F9FBF9] text-sm font-medium cursor-pointer transition"><span class="w-4 h-4 rounded-full border-2 border-current shrink-0"></span><span>${esc(o)}</span></label></div>`).join('')}</div>`;
+        }
+        if (f.type === 'checkbox') {
+          return `<div class="flex flex-wrap gap-2">${(f.options || []).map((o, i) => `<div><input type="checkbox" id="${id}_${i}" name="${id}" value="${esc(o)}" data-col-key="${ck}" class="sr-only chip-input"/><label for="${id}_${i}" class="chip-label touch-btn inline-flex items-center px-3.5 py-2 rounded-full border border-gt bg-[#F9FBF9] text-sm font-medium cursor-pointer transition">${esc(o)}</label></div>`).join('')}</div>`;
+        }
+        if (f.type === 'rating') {
+          return `<div class="flex items-center gap-1"><input type="hidden" id="${id}" data-col-key="${ck}" value=""/>${[1,2,3,4,5].map(n => `<button type="button" data-star-f="${esc(f.id)}" data-star-v="${n}" class="star-btn touch-btn p-1 text-slate-300 hover:text-[#F5A623]"><svg class="w-8 h-8 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></button>`).join('')}<span id="rTxt_${esc(f.id)}" class="text-xs font-bold text-[#9A6B11] ml-2"></span></div>`;
+        }
+        return '';
+      }
+
+      // ==================== CONFIRMATION VIEW ====================
+      function renderConfirmation() {
+        const sub = lastSubmission, wa = config.whatsapp;
+        const waNum = (wa.number || '918939915577').replace(/\D/g, '');
+        const refLink = buildFormUrl(sub.templateId, sub.refId);
+        const brochure = getBrochure(sub.course);
+        const vars = {
+          full_name: sub.record.full_name || 'Student', course: sub.course || 'Selected Course',
+          branch: sub.record.branch || 'Preferred Centre', ref_id: sub.refId,
+          promo_code: wa.promoCode || 'GREENS2026', template_name: sub.templateName, referral_link: refLink
+        };
+        const confirmMsg = fillTpl(wa.confirmTemplate, vars);
+        const shareMsg = fillTpl(wa.shareTemplate, vars);
+        const confirmUrl = `https://wa.me/${waNum}?text=${encodeURIComponent(confirmMsg)}`;
+        const shareUrl = `https://wa.me/?text=${encodeURIComponent(shareMsg)}`;
+
+        return `
+          <div class="space-y-4">
+            <section class="bg-white rounded-[14px] border border-gt shadow-sm overflow-hidden">
+              <div class="h-2 grad-top-accent"></div>
+              <div class="p-5 sm:p-8 text-center">
+                <div class="w-16 h-16 mx-auto rounded-full bg-gt-sage border-2 border-[#D4AF37] text-[#1B3B22] flex items-center justify-center mb-4 animate-pop">
+                  <svg class="w-9 h-9" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                </div>
+                <div class="flex flex-wrap justify-center gap-2 mb-3">
+                  <span class="px-3.5 py-1 rounded-full bg-[#1B3B22] text-[#FFF1A8] border border-[#D4AF37] text-xs font-mono font-bold">Ref ID: ${esc(sub.refId)}</span>
+                  ${sub.course ? `<span class="px-3 py-1 rounded-full bg-gt-sage text-[#18351E] text-xs font-bold">${esc(sub.course)}</span>` : ''}
+                  ${sub.referredBy ? `<span class="px-3 py-1 rounded-full bg-[#FDF8E7] text-[#9A6B11] border border-[#D4AF37]/50 text-xs font-bold">🎁 Referred by ${esc(sub.referredBy)}</span>` : ''}
+                </div>
+                <h2 class="font-extrabold text-2xl sm:text-3xl text-[#18351E]">${esc(config.branding.successTitle)}</h2>
+                <p class="text-sm text-[#4B5B51] mt-2 max-w-lg mx-auto">${esc(config.branding.successMessage)}</p>
+
+                <!-- Promo Offer Box -->
+                <div class="mt-6 rounded-2xl bg-[#1B3B22] border border-[#D4AF37] p-4 sm:p-5 text-left sm:flex items-center justify-between gap-4 text-white">
+                  <div>
+                    <div class="text-[10px] font-extrabold uppercase tracking-wider text-[#F5D061]">★ Exclusive Admission Offer</div>
+                    <div class="font-bold text-sm sm:text-base mt-0.5">${esc(wa.promoTitle)}</div>
+                    <p class="text-xs text-emerald-100/90 mt-0.5">${esc(wa.promoSubtitle)}</p>
+                  </div>
+                  <div class="mt-3 sm:mt-0 flex items-center gap-2 shrink-0">
+                    <code class="px-3 py-2 rounded-xl bg-white/10 border border-dashed border-[#F5D061] font-mono font-extrabold text-sm text-[#F5D061]">${esc(wa.promoCode)}</code>
+                    <button type="button" id="copyPromoBtn" class="touch-btn px-3.5 py-2 rounded-xl bg-[#F5D061] text-[#18351E] text-xs font-extrabold">Copy</button>
+                  </div>
+                </div>
+
+                <!-- Side-by-Side Primary CTAs -->
+                <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <a id="waConfirmCta" href="${esc(confirmUrl)}" target="_blank" rel="noopener noreferrer" class="touch-btn inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#1EBE5D] text-white font-bold text-sm transition">
+                    Confirm &amp; Claim Offer on WhatsApp
+                  </a>
+                  ${brochure ? `<button type="button" id="dlBrochureBtn" class="touch-btn bg-gt-primary inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl text-white font-bold text-sm transition">📄 Download ${esc(sub.course || 'Course')} Syllabus PDF</button>` : ''}
+                </div>
+
+                <div id="waCdBox" class="hidden mt-3 inline-flex items-center gap-2 bg-gt-sage px-3.5 py-1.5 rounded-full text-xs font-semibold text-[#18351E]">
+                  <span id="waCdTxt"></span><button type="button" id="waCdCancel" class="text-red-600 font-bold hover:underline">Cancel</button>
+                </div>
+
+                <!-- Live WhatsApp Chat Bubble Preview -->
+                <div class="mt-5 text-left">
+                  <div class="text-[11px] font-bold uppercase tracking-wider text-[#6B776D] mb-1.5">WhatsApp Message Preview</div>
+                  <div class="wa-bg rounded-xl p-3.5 border border-gt">
+                    <div class="wa-bubble p-3 text-xs text-slate-800 whitespace-pre-line max-w-md ml-auto">${esc(confirmMsg)}<div class="text-[10px] text-slate-500 text-right mt-1">Just now ✓✓</div></div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Referral & 1080x1920 Status Card -->
+            <section class="bg-white rounded-[14px] border border-gt p-5 sm:p-6">
+              <h3 class="font-bold text-lg text-[#18351E]">🎁 Share Personal Referral Link &amp; Earn Discount</h3>
+              <p class="text-xs text-[#4B5B51] mt-1">Friends who apply via your link automatically credit your Ref ID (<strong>${esc(sub.refId)}</strong>) in Google Sheets.</p>
+              <div class="mt-3 flex flex-col sm:flex-row gap-2">
+                <input type="text" readonly value="${esc(refLink)}" class="flex-1 rounded-xl border border-gt bg-[#F7FAF7] px-3 py-2 text-xs font-mono text-slate-700"/>
+                <button type="button" id="copyRefBtn" data-link="${esc(refLink)}" class="touch-btn px-4 py-2 rounded-xl bg-gt-primary text-white text-xs font-bold shrink-0">Copy Referral Link</button>
+              </div>
+              <div class="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <a href="${esc(shareUrl)}" target="_blank" rel="noopener noreferrer" class="touch-btn inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-gt-sage text-[#18351E] border border-[#D4E3D7] text-xs font-bold">Share Referral on WhatsApp</a>
+                <button type="button" id="dlStatusBtn" class="touch-btn inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-[#FDF8E7] text-[#18351E] border border-[#D4AF37] text-xs font-bold">Download 1080×1920 Status Card (PNG)</button>
+              </div>
+            </section>
+
+            <div class="text-center"><button type="button" id="anotherBtn" class="touch-btn text-sm font-bold text-[#18351E] hover:underline">&larr; Submit Another Response</button></div>
+          </div>
+        `;
+      }
+
+      // ==================== STUDENT EVENTS & AUTO-SAVE DRAFT ====================
+      function getFieldVal(f) {
+        const id = `inp_${f.id}`;
+        if (f.type === 'radio') { const el = document.querySelector(`input[name="${id}"]:checked`); return el ? el.value : ''; }
+        if (f.type === 'checkbox') return Array.from(document.querySelectorAll(`input[name="${id}"]:checked`)).map(x => x.value).join(', ');
+        const el = document.getElementById(id); return el ? el.value.trim() : '';
+      }
+
+      function saveDraft(tpl) {
+        const d = {};
+        tpl.fields.forEach(f => { if (f.type !== 'section') d[f.id] = getFieldVal(f); });
+        try { localStorage.setItem(`${LS_DRAFT}_${tpl.id}`, JSON.stringify(d)); } catch (e) {}
+      }
+
+      function restoreDraft(tpl) {
+        try {
+          const d = JSON.parse(localStorage.getItem(`${LS_DRAFT}_${tpl.id}`) || '{}');
+          tpl.fields.forEach(f => {
+            const v = d[f.id]; if (!v) return;
+            const id = `inp_${f.id}`;
+            if (f.type === 'radio') {
+              document.querySelectorAll(`input[name="${id}"]`).forEach(el => { if (el.value === v) el.checked = true; });
+            } else if (f.type === 'checkbox') {
+              const arr = v.split(', ');
+              document.querySelectorAll(`input[name="${id}"]`).forEach(el => { if (arr.includes(el.value)) el.checked = true; });
+            } else {
+              const el = document.getElementById(id); if (el) el.value = v;
+            }
+          });
+        } catch (e) {}
+      }
+
+      function updateProgress(tpl) {
+        const req = tpl.fields.filter(f => f.type !== 'section' && f.required);
+        let done = 0; req.forEach(f => { if (getFieldVal(f)) done++; });
+        const pct = req.length ? Math.round((done / req.length) * 100) : 100;
+        const fill = document.getElementById('progressFill'), txt = document.getElementById('progressText');
+        if (fill) fill.style.width = `${pct}%`;
+        if (txt) txt.textContent = `${pct}% completed`;
+      }
+
+      function setErr(fid, msg) {
+        const c = document.querySelector(`.q-card[data-fid="${fid}"]`); if (!c) return;
+        const e = c.querySelector('.err-msg');
+        c.classList.toggle('has-error', Boolean(msg));
+        if (e) { e.textContent = msg || ''; e.classList.toggle('hidden', !msg); }
+      }
+
+      function bindStudentEvents(tpl) {
+        const openAdm = () => { if (isAdminAuth) { appMode = 'admin'; renderApp(); } else openAdminLogin(); };
+        const topAdm = document.getElementById('topAdminBtn'); if (topAdm) topAdm.onclick = openAdm;
+        const navDemo = document.getElementById('navDemoBtn');
+        if (navDemo) navDemo.onclick = () => { currentTemplateId = 'free-demo'; lastSubmission = null; renderApp(); setTimeout(() => scrollToForm(), 80); };
+
+        document.querySelectorAll('[data-nav]').forEach(btn => {
+          btn.onclick = () => {
+            mobileNavOpen = false;
+            const d = document.getElementById('mobMenuDrawer'); if (d) d.classList.add('hidden');
+            const n = btn.dataset.nav;
+            if (n === 'form' || n === 'courses') scrollToForm();
+            else if (n === 'centres') scrollToForm('', true);
+            else if (n === 'admin') openAdm();
+          };
+        });
+
+        const mobBtn = document.getElementById('mobMenuBtn');
+        if (mobBtn) mobBtn.onclick = () => { mobileNavOpen = !mobileNavOpen; document.getElementById('mobMenuDrawer').classList.toggle('hidden', !mobileNavOpen); };
+
+        const hStart = document.getElementById('heroStartBtn'); if (hStart) hStart.onclick = () => scrollToForm();
+        const hDemo = document.getElementById('heroDemoBtn'); if (hDemo) hDemo.onclick = () => { currentTemplateId = 'free-demo'; lastSubmission = null; renderApp(); setTimeout(() => scrollToForm(), 80); };
+        const hCentres = document.getElementById('heroCentresBtn'); if (hCentres) hCentres.onclick = () => scrollToForm('', true);
+        document.querySelectorAll('.tech-btn').forEach(b => { b.onclick = () => scrollToForm(b.dataset.techCourse); });
+
+        // Floating Assistant
+        const astT = document.getElementById('astToggle'), astC = document.getElementById('astClose'), astP = document.getElementById('astPop'), astJ = document.getElementById('astJump');
+        if (astT && astP) astT.onclick = () => { assistantOpen = !assistantOpen; astP.classList.toggle('hidden', !assistantOpen); };
+        if (astC && astP) astC.onclick = () => { assistantOpen = false; astP.classList.add('hidden'); };
+        if (astJ) astJ.onclick = () => { assistantOpen = false; if (astP) astP.classList.add('hidden'); scrollToForm(); };
+
+        // Template Switcher
+        document.querySelectorAll('.tpl-switch-btn').forEach(b => {
+          b.onclick = () => { currentTemplateId = b.dataset.tplSwitch; lastSubmission = null; renderApp(); };
+        });
+
+        if (lastSubmission) {
+          const cp = document.getElementById('copyPromoBtn'); if (cp) cp.onclick = () => copyText(config.whatsapp.promoCode, 'Promo code copied!');
+          const db = document.getElementById('dlBrochureBtn'); if (db) db.onclick = () => downloadBrochure(lastSubmission.course);
+          const cr = document.getElementById('copyRefBtn'); if (cr) cr.onclick = () => copyText(cr.dataset.link, 'Referral link copied!');
+          const ds = document.getElementById('dlStatusBtn'); if (ds) ds.onclick = () => generateStatusCard({ course: lastSubmission.course || lastSubmission.templateName, refId: lastSubmission.refId, name: lastSubmission.record.full_name || 'Student' });
+          const an = document.getElementById('anotherBtn'); if (an) an.onclick = () => { clearInterval(waTimer); lastSubmission = null; renderApp(); setTimeout(() => scrollToForm(), 80); };
+
+          const wa = config.whatsapp, cta = document.getElementById('waConfirmCta'), box = document.getElementById('waCdBox'), txt = document.getElementById('waCdTxt'), can = document.getElementById('waCdCancel');
+          if (wa.autoOpen && Number(wa.autoOpenSeconds) > 0 && cta && box) {
+            let s = Number(wa.autoOpenSeconds);
+            box.classList.remove('hidden'); txt.textContent = `Opening WhatsApp in ${s}s...`;
+            waTimer = setInterval(() => {
+              s--;
+              if (s <= 0) { clearInterval(waTimer); box.classList.add('hidden'); window.open(cta.href, '_blank', 'noopener,noreferrer'); }
+              else txt.textContent = `Opening WhatsApp in ${s}s...`;
+            }, 1000);
+            if (can) can.onclick = () => { clearInterval(waTimer); box.classList.add('hidden'); };
+          }
+          return;
+        }
+
+        const form = document.getElementById('studentForm'); if (!form) return;
+        restoreDraft(tpl);
+
+        form.querySelectorAll('.star-btn').forEach(btn => {
+          btn.onclick = () => {
+            const fid = btn.dataset.starF, v = Number(btn.dataset.starV);
+            const h = document.getElementById(`inp_${fid}`); if (h) h.value = String(v);
+            form.querySelectorAll(`.star-btn[data-star-f="${fid}"]`).forEach(s => {
+              s.classList.toggle('text-[#F5A623]', Number(s.dataset.starV) <= v);
+              s.classList.toggle('text-slate-300', Number(s.dataset.starV) > v);
+            });
+            const rt = document.getElementById(`rTxt_${fid}`); if (rt) rt.textContent = `${v} / 5 ★`;
+            setErr(fid, ''); saveDraft(tpl); updateProgress(tpl);
+          };
+        });
+
+        const onFieldChange = e => {
+          const c = e.target.closest('.q-card'); if (c) setErr(c.dataset.fid, '');
+          saveDraft(tpl); updateProgress(tpl);
+        };
+        form.addEventListener('input', onFieldChange);
+        form.addEventListener('change', onFieldChange);
+
+        document.getElementById('clearFormBtn').onclick = () => openConfirm({
+          title: 'Clear Form?', message: 'All entered answers on this form will be reset.', confirmText: 'Clear Form', danger: true,
+          onConfirm: () => {
+            form.reset(); localStorage.removeItem(`${LS_DRAFT}_${tpl.id}`);
+            tpl.fields.forEach(f => setErr(f.id, '')); updateProgress(tpl);
+          }
+        });
+
+        form.onsubmit = async e => {
+          e.preventDefault();
+          let firstErr = null;
+          const refId = genRefId();
+          const rec = {
+            timestamp: new Date().toISOString(), ref_id: refId, template_id: tpl.id,
+            referred_by: incomingRef || '', referral_count: 0, referral_discount_status: 'Not Yet Eligible'
+          };
+
+          tpl.fields.forEach(f => {
+            if (f.type === 'section') return;
+            const v = getFieldVal(f), k = f.key || slugKey(f.label);
+            let err = '';
+            if (f.required && !v) err = `Please complete "${f.label}".`;
+            else if (v && f.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) err = 'Enter a valid email address.';
+            else if (v && f.type === 'phone' && v.replace(/\D/g, '').length < 10) err = 'Enter a valid 10-digit mobile number.';
+            setErr(f.id, err);
+            if (err && !firstErr) firstErr = document.querySelector(`.q-card[data-fid="${f.id}"]`);
+            rec[k] = v;
+          });
+
+          if (firstErr) { firstErr.scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
+
+          const btn = document.getElementById('submitBtn');
+          btn.disabled = true; btn.textContent = 'Submitting...';
+
+          try {
+            if (isSheetLinked()) {
+              await fetch(config.sheets.scriptUrl.trim(), {
+                method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                body: JSON.stringify({ action: 'submit', sheetTab: tpl.sheetTab || 'Course_Enquiry', data: rec })
+              });
+            } else {
+              await new Promise(r => setTimeout(r, 320));
+            }
+            if (incomingRef) {
+              const refRow = localResponses.find(r => r.ref_id === incomingRef);
+              if (refRow) { refRow.referral_count = Number(refRow.referral_count || 0) + 1; refRow.referral_discount_status = 'Eligible'; }
+            }
+            localResponses.unshift(rec); saveResponses();
+            localStorage.removeItem(`${LS_DRAFT}_${tpl.id}`);
+            lastSubmission = { refId, templateId: tpl.id, templateName: tpl.name, course: rec.course || '', referredBy: incomingRef, record: rec };
+            renderApp(); window.scrollTo({ top: 0, behavior: 'smooth' });
+          } catch (err) {
+            showToast('Submission failed. Try again.', 'error');
+            btn.disabled = false; btn.textContent = config.branding.submitText || 'Submit Application';
+          }
+        };
+
+        updateProgress(tpl);
+      }
+
+      // ==================== ADMIN STUDIO (7 TABS) ====================
+      function genCodeGs() {
+        return `// Greens Technologies Form Studio — Google Apps Script (Code.gs)
+// Deploy -> New deployment -> Web app (Execute as: Me | Who has access: Anyone)
+function doPost(e) {
+  try {
+    var payload = JSON.parse(e.postData.contents);
+    var ss = SpreadsheetApp.getActiveSpreadsheet();
+    if (payload.action === 'saveConfig' && payload.config) {
+      var cs = ss.getSheetByName('_FormConfig') || ss.insertSheet('_FormConfig');
+      cs.clearContents(); cs.getRange(1,1).setValue(JSON.stringify(payload.config));
+      return jsonOut({ status: 'ok' });
+    }
+    var sheet = ss.getSheetByName(payload.sheetTab || 'Course_Enquiry') || ss.insertSheet(payload.sheetTab || 'Course_Enquiry');
+    var data = payload.data || payload;
+    var keys = Object.keys(data);
+    var hdrs = sheet.getLastColumn() > 0 ? sheet.getRange(1,1,1,sheet.getLastColumn()).getValues()[0] : [];
+    if (!hdrs.length || !hdrs[0]) { sheet.getRange(1,1,1,keys.length).setValues([keys]); hdrs = keys; }
+    else keys.forEach(function(k){ if (hdrs.indexOf(k) === -1) { hdrs.push(k); sheet.getRange(1, hdrs.length).setValue(k); } });
+    sheet.appendRow(hdrs.map(function(h){ return data[h] !== undefined ? data[h] : ''; }));
+    if (data.referred_by) creditReferrer(ss, String(data.referred_by).trim());
+    return jsonOut({ status: 'ok' });
+  } catch (err) { return jsonOut({ status: 'error', message: err.toString() }); }
+}
+function creditReferrer(ss, refId) {
+  ss.getSheets().forEach(function(sh){
+    if (sh.getName() === '_FormConfig' || sh.getLastRow() < 2) return;
+    var vals = sh.getDataRange().getValues(), h = vals[0];
+    var ri = h.indexOf('ref_id'), ci = h.indexOf('referral_count'), si = h.indexOf('referral_discount_status');
+    if (ri < 0 || ci < 0 || si < 0) return;
+    for (var r = 1; r < vals.length; r++) {
+      if (String(vals[r][ri]).trim() === refId) {
+        sh.getRange(r + 1, ci + 1).setValue((Number(vals[r][ci]) || 0) + 1);
+        sh.getRange(r + 1, si + 1).setValue('Eligible');
+      }
+    }
+  });
+}
+function doGet(e) {
+  var act = (e && e.parameter && e.parameter.action) || 'status', ss = SpreadsheetApp.getActiveSpreadsheet();
+  if (act === 'getConfig') {
+    var cs = ss.getSheetByName('_FormConfig');
+    return cs && cs.getLastRow() ? jsonOut({ status: 'ok', config: JSON.parse(cs.getRange(1,1).getValue()) }) : jsonOut({ status: 'empty' });
+  }
+  if (act === 'getResponses') {
+    var rows = [];
+    ss.getSheets().forEach(function(sh){
+      if (sh.getName() === '_FormConfig' || sh.getLastRow() < 2) return;
+      var v = sh.getDataRange().getValues(), h = v[0];
+      for (var i = v.length - 1; i >= 1; i--) { var o = {}; h.forEach(function(k, j){ o[k] = v[i][j]; }); rows.push(o); }
+    });
+    return jsonOut({ status: 'ok', rows: rows });
+  }
+  return jsonOut({ status: 'ok', service: 'Greens Form Studio' });
+}
+function jsonOut(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }`;
+      }
+
+      function renderAdminView() {
+        const tabs = [
+          ['templates', 'Templates'], ['builder', 'Form Builder'], ['branding', 'Branding & Theme'],
+          ['brochures', 'Brochures'], ['whatsapp', 'WhatsApp & Promo'], ['sheets', 'Google Sheets'], ['responses', 'Responses & Publish']
+        ];
+
+        appRoot.innerHTML = `
+          <div class="flex-1 flex flex-col lg:flex-row min-h-screen">
+            <aside class="hidden lg:flex lg:flex-col w-64 shrink-0 bg-[#1B3B22] text-white border-r border-[#D4AF37]/30">
+              <div class="p-5 border-b border-white/10 flex items-center gap-3">${renderBrandLogo(40, 'asb')}${renderWordmark(true, 'text-sm')}</div>
+              <nav class="flex-1 p-3 space-y-1">
+                ${tabs.map(([id, lbl]) => `<button type="button" data-tab="${id}" class="tab-btn touch-btn w-full text-left px-4 py-2.5 rounded-xl text-sm font-semibold transition ${activeTab === id ? 'bg-[#F5D061] text-[#18351E] font-bold' : 'text-emerald-100 hover:bg-white/10'}">${lbl}</button>`).join('')}
+              </nav>
+              <div class="p-4 border-t border-white/10">
+                <button type="button" id="admLogout" class="touch-btn w-full px-3 py-2 rounded-xl text-xs font-semibold text-emerald-200 hover:bg-red-500/20 text-left">Logout Studio</button>
+              </div>
+            </aside>
+
+            <div class="flex-1 flex flex-col min-w-0">
+              <header class="sticky top-0 z-30 bg-white border-b border-gt">
+                <div class="px-4 sm:px-6 py-3 flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-2.5"><div class="lg:hidden">${renderBrandLogo(34, 'amob')}</div><h1 class="font-extrabold text-sm sm:text-base text-[#18351E]">${tabs.find(t => t[0] === activeTab)[1]}</h1></div>
+                  <div class="flex items-center gap-2">
+                    <button type="button" id="admPreview" class="touch-btn px-3 sm:px-4 py-2 rounded-xl text-xs font-bold bg-[#FDF8E7] text-[#18351E] border border-[#D4AF37]">Live Preview</button>
+                    <button type="button" id="admSave" class="touch-btn bg-gt-primary px-4 py-2 rounded-xl text-xs font-bold text-white">Save</button>
+                    <button type="button" id="admExitMob" class="lg:hidden touch-btn px-2.5 py-2 rounded-xl text-xs text-slate-500">Exit</button>
+                  </div>
+                </div>
+                <div class="lg:hidden bg-[#1B3B22] px-3 py-2 flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+                  ${tabs.map(([id, lbl]) => `<button type="button" data-tab="${id}" class="tab-btn shrink-0 px-3.5 py-2 rounded-full text-xs font-bold ${activeTab === id ? 'bg-[#F5D061] text-[#18351E]' : 'bg-white/10 text-emerald-100'}">${lbl}</button>`).join('')}
+                </div>
+              </header>
+              <main class="flex-1 p-4 sm:p-6 max-w-6xl w-full mx-auto">${renderAdminTabContent()}</main>
+            </div>
+          </div>
+        `;
+
+        document.querySelectorAll('.tab-btn').forEach(b => { b.onclick = () => { activeTab = b.dataset.tab; renderApp(); }; });
+        document.getElementById('admSave').onclick = () => { saveConfig(); applyTheme(); showToast('All changes saved!'); };
+        document.getElementById('admPreview').onclick = () => { appMode = 'preview'; lastSubmission = null; renderApp(); };
+        const doLogout = () => { isAdminAuth = false; sessionStorage.removeItem(SS_AUTH); appMode = 'student'; history.replaceState(null, '', window.location.pathname + window.location.search); renderApp(); };
+        const l1 = document.getElementById('admLogout'), l2 = document.getElementById('admExitMob');
+        if (l1) l1.onclick = doLogout; if (l2) l2.onclick = doLogout;
+
+        bindAdminTabEvents();
+      }
+
+      function renderAdminTabContent() {
+        if (activeTab === 'templates') {
+          return `
+            <div class="space-y-4">
+              <div class="flex justify-between items-center"><h2 class="font-bold text-xl text-[#18351E]">Form Templates</h2><button type="button" id="newTplBtn" class="touch-btn bg-gt-primary px-4 py-2 rounded-xl text-white text-xs font-bold">+ New Template</button></div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                ${config.templates.map(t => `
+                  <div class="bg-white rounded-2xl border p-5 flex flex-col justify-between gap-3 ${config.activeTemplateId === t.id ? 'border-[#1B3B22] ring-2 ring-[#D4AF37]/30' : 'border-gt'}">
+                    <div>
+                      <div class="flex items-center gap-2"><h3 class="font-bold text-base text-[#18351E]">${esc(t.name)}</h3>${config.activeTemplateId === t.id ? '<span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-[#1B3B22] text-[#F5D061]">Default</span>' : ''}</div>
+                      <p class="text-xs text-[#525E56] mt-1">${esc(t.description)}</p>
+                      <div class="mt-2 flex flex-wrap gap-1.5 text-[11px] font-mono"><span class="px-2 py-0.5 rounded bg-slate-100">?form=${esc(t.id)}</span><span class="px-2 py-0.5 rounded bg-gt-sage text-[#18351E]">Tab: ${esc(t.sheetTab)}</span></div>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-2 border-t border-slate-100">
+                      ${config.activeTemplateId !== t.id ? `<button type="button" data-def="${esc(t.id)}" class="px-3 py-1.5 rounded-lg bg-[#1B3B22] text-[#F5D061] text-xs font-bold">Set Default</button>` : ''}
+                      <button type="button" data-edit="${esc(t.id)}" class="px-3 py-1.5 rounded-lg bg-gt-sage text-[#18351E] text-xs font-bold">Edit Fields</button>
+                      <button type="button" data-copy-u="${esc(buildFormUrl(t.id))}" class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Copy Link</button>
+                      <button type="button" data-dup-t="${esc(t.id)}" class="px-2.5 py-1.5 rounded-lg text-xs text-slate-500 hover:bg-slate-100">Duplicate</button>
+                      ${config.templates.length > 1 ? `<button type="button" data-del-t="${esc(t.id)}" class="px-2.5 py-1.5 rounded-lg text-xs text-red-600 hover:bg-red-50">Delete</button>` : ''}
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            </div>`;
+        }
+
+        if (activeTab === 'builder') {
+          const tpl = getTpl(builderTemplateId); builderTemplateId = tpl.id;
+          const sel = tpl.fields.find(f => f.id === selectedFieldId) || tpl.fields[0];
+          if (sel) selectedFieldId = sel.id;
+          return `
+            <div class="space-y-4">
+              <div class="bg-white rounded-2xl border border-gt p-4 flex flex-wrap items-center justify-between gap-3">
+                <div class="flex flex-wrap items-center gap-3">
+                  <select id="bTplSel" class="gt-input rounded-xl border border-slate-300 bg-white px-3 py-1.5 text-sm font-bold text-[#18351E]">${config.templates.map(t => `<option value="${esc(t.id)}" ${t.id === tpl.id ? 'selected' : ''}>${esc(t.name)}</option>`).join('')}</select>
+                  <input type="text" id="bSheetTab" value="${esc(tpl.sheetTab)}" class="gt-input rounded-xl border border-slate-300 px-3 py-1.5 text-xs font-mono w-40" placeholder="Sheet Tab"/>
+                </div>
+                <div class="flex gap-2">
+                  <button type="button" id="addQBtn" class="touch-btn bg-gt-primary px-4 py-2 rounded-xl text-white text-xs font-bold">+ Add Question</button>
+                  <button type="button" id="addSBtn" class="touch-btn px-3 py-2 rounded-xl bg-gt-sage text-[#18351E] text-xs font-bold">+ Section</button>
+                </div>
+              </div>
+              <div class="grid grid-cols-1 xl:grid-cols-12 gap-5">
+                <div class="xl:col-span-6 space-y-2">
+                  ${tpl.fields.map((f, i) => `
+                    <div data-sf="${esc(f.id)}" class="cursor-pointer bg-white rounded-xl border p-3.5 flex items-start justify-between gap-2 ${f.id === selectedFieldId ? 'border-[#1B3B22] ring-2 ring-[#D4AF37]/30' : 'border-gt'}">
+                      <div class="min-w-0">
+                        <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-gt-sage text-[#18351E]">${esc(f.type)}</span>
+                        ${f.required ? '<span class="text-[10px] font-bold text-red-600 ml-1">Required</span>' : ''}
+                        <div class="font-semibold text-sm text-[#112217] mt-1 truncate">${esc(f.label)}</div>
+                      </div>
+                      <div class="flex gap-1 shrink-0" onclick="event.stopPropagation()">
+                        <button type="button" data-up="${i}" class="p-1.5 text-xs rounded hover:bg-slate-100">↑</button>
+                        <button type="button" data-dn="${i}" class="p-1.5 text-xs rounded hover:bg-slate-100">↓</button>
+                        <button type="button" data-df="${i}" class="p-1.5 text-xs rounded hover:bg-slate-100">⧉</button>
+                        <button type="button" data-xf="${i}" class="p-1.5 text-xs rounded text-red-500 hover:bg-red-50">✕</button>
+                      </div>
+                    </div>
+                  `).join('')}
+                </div>
+                <div class="xl:col-span-6">
+                  ${sel ? `
+                    <div class="sticky top-20 bg-white rounded-2xl border border-gt p-5 space-y-3.5">
+                      <h3 class="font-bold text-base text-[#18351E] border-b pb-2">Field Editor</h3>
+                      <div><label class="block text-xs font-semibold mb-1">Label</label><input type="text" id="iLbl" value="${esc(sel.label)}" class="gt-input w-full rounded-xl border border-slate-300 px-3 py-2 text-sm"/></div>
+                      <div class="grid grid-cols-2 gap-3">
+                        <div><label class="block text-xs font-semibold mb-1">Type</label><select id="iType" class="gt-input w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm">${FIELD_TYPES.map(([v, l]) => `<option value="${v}" ${sel.type === v ? 'selected' : ''}>${l}</option>`).join('')}</select></div>
+                        ${sel.type !== 'section' ? `<div><label class="block text-xs font-semibold mb-1">Sheet Column Key</label><input type="text" id="iKey" value="${esc(sel.key)}" class="gt-input w-full rounded-xl border border-slate-300 px-3 py-2 text-sm font-mono"/></div>` : ''}
+                      </div>
+                      <div><label class="block text-xs font-semibold mb-1">Placeholder / Helper</label><input type="text" id="iPh" value="${esc(sel.placeholder || '')}" class="gt-input w-full rounded-xl border border-slate-300 px-3 py-2 text-sm"/></div>
+                      ${sel.type !== 'section' ? `<label class="flex items-center gap-2 cursor-pointer"><input type="checkbox" id="iReq" ${sel.required ? 'checked' : ''} class="w-4 h-4 accent-[#1B3B22]"/><span class="text-sm font-medium">Required</span></label>` : ''}
+                      ${['select', 'radio', 'checkbox'].includes(sel.type) ? `
+                        <div class="pt-2 border-t"><label class="block text-xs font-semibold mb-1">Options (one per line)</label>
+                        <textarea id="iOpts" rows="5" class="gt-input w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-mono">${esc((sel.options || []).join('\n'))}</textarea></div>
+                      ` : ''}
+                    </div>
+                  ` : ''}
+                </div>
+              </div>
+            </div>`;
+        }
+
+        if (activeTab === 'branding') {
+          const b = config.branding, t = config.theme;
+          return `
+            <div class="space-y-5">
+              <div class="bg-white rounded-2xl border border-gt p-5 space-y-4">
+                <div class="flex items-center gap-3.5 pb-3 border-b">${renderBrandLogo(52, 'bpr')}${renderWordmark(false, 'text-lg')}</div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                  <div class="sm:col-span-2"><label class="block text-xs font-semibold mb-1">Custom Logo URL (Leave blank for exact built-in GT SVG)</label><input type="url" data-bk="logoUrl" value="${esc(b.logoUrl)}" class="bf gt-input w-full rounded-xl border border-slate-300 px-3 py-2 text-xs"/></div>
+                  <div><label class="block text-xs font-semibold mb-1">Hero Line 1</label><input type="text" data-bk="heroLine1" value="${esc(b.heroLine1)}" class="bf gt-input w-full rounded-xl border border-slate-300 px-3 py-2 text-sm"/></div>
+                  <div><label class="block text-xs font-semibold mb-1">Hero Line 2 (Italic Green)</label><input type="text" data-bk="heroLine2" value="${esc(b.heroLine2)}" class="bf gt-input w-full rounded-xl border border-slate-300 px-3 py-2 text-sm"/></div>
+                  <div><label class="block text-xs font-semibold mb-1">Contact Phone</label><input type="text" data-bk="phone" value="${esc(b.phone)}" class="bf gt-input w-full rounded-xl border border-slate-300 px-3 py-2 text-sm"/></div>
+                  <div><label class="block text-xs font-semibold mb-1">Contact Email</label><input type="email" data-bk="email" value="${esc(b.email)}" class="bf gt-input w-full rounded-xl border border-slate-300 px-3 py-2 text-sm"/></div>
+                  <div><label class="block text-xs font-semibold mb-1">Submit Button Text</label><input type="text" data-bk="submitText" value="${esc(b.submitText)}" class="bf gt-input w-full rounded-xl border border-slate-300 px-3 py-2 text-sm"/></div>
+                  <div><label class="block text-xs font-semibold mb-1">Admin Passcode</label><input type="text" id="admPassSet" value="${esc(config.security.adminPasscode)}" class="gt-input w-full rounded-xl border border-slate-300 px-3 py-2 text-sm font-mono"/></div>
+                </div>
+              </div>
+
+              <div class="bg-white rounded-2xl border border-gt p-5 space-y-3">
+                <h3 class="font-bold text-sm text-[#18351E]">Theme Presets &amp; Colors</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                  ${THEME_PRESETS.map(p => `<button type="button" data-tp="${p.id}" class="tp-btn touch-btn px-3 py-2.5 rounded-xl border text-xs font-bold flex items-center gap-2 ${t.presetId === p.id ? 'border-[#1B3B22] bg-gt-sage' : 'border-gt'}"><span class="w-4 h-4 rounded-full" style="background:${p.primary}"></span><span class="w-4 h-4 rounded-full" style="background:${p.accent}"></span><span>${p.name}</span></button>`).join('')}
+                </div>
+                <div class="flex flex-wrap gap-5 pt-2">
+                  <label class="flex items-center gap-2 text-xs font-semibold">Primary: <input type="color" id="cPri" value="${esc(t.primary)}" class="w-8 h-8 rounded cursor-pointer"/></label>
+                  <label class="flex items-center gap-2 text-xs font-semibold">Accent: <input type="color" id="cAcc" value="${esc(t.accent)}" class="w-8 h-8 rounded cursor-pointer"/></label>
+                </div>
+              </div>
+
+              <div class="bg-white rounded-2xl border border-gt p-5 divide-y divide-slate-100">
+                ${[['showHeroCards', 'Hero Floating Cards (Why Greens & 4.8★ Google Rating)'], ['showTechStrip', 'Technology Icon Strip'], ['showFloatingAssistant', 'Floating Bottom-Right Assistant & WhatsApp'], ['showFooter', 'Branded OMR Head Office Footer']].map(([k, lbl]) => `
+                  <label class="py-2.5 flex items-center justify-between cursor-pointer"><span class="text-sm font-medium">${lbl}</span><input type="checkbox" data-bt="${k}" ${b[k] ? 'checked' : ''} class="bt w-5 h-5 accent-[#1B3B22]"/></label>
+                `).join('')}
+              </div>
+            </div>`;
+        }
+
+        if (activeTab === 'brochures') {
+          const courses = Object.keys(config.brochures.courses || {});
+          return `
+            <div class="bg-white rounded-2xl border border-gt p-5 space-y-4">
+              <div class="flex flex-wrap justify-between items-center gap-2">
+                <h2 class="font-bold text-lg text-[#18351E]">Course Syllabus PDF Brochures (Google Drive)</h2>
+                <button type="button" id="addBrBtn" class="bg-gt-primary px-3.5 py-2 rounded-xl text-white text-xs font-bold">+ Add Course</button>
+              </div>
+              <div><label class="block text-xs font-semibold mb-1">Default Fallback Brochure URL</label><input type="text" id="defBrUrl" value="${esc(config.brochures.defaultUrl)}" class="gt-input w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-mono"/></div>
+              <div class="space-y-2.5">
+                ${courses.map(c => `
+                  <div class="flex flex-col sm:flex-row gap-2 p-3 rounded-xl bg-[#F7FAF7] border border-gt">
+                    <span class="sm:w-56 text-xs font-bold text-[#18351E] flex items-center">${esc(c)}</span>
+                    <input type="text" data-br-c="${esc(c)}" value="${esc(config.brochures.courses[c])}" placeholder="Google Drive PDF share link..." class="br-in gt-input flex-1 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-mono"/>
+                    <button type="button" data-br-t="${esc(c)}" class="px-3 py-1.5 rounded-lg bg-white border border-gt text-xs font-bold text-[#18351E]">Test</button>
+                  </div>
+                `).join('')}
+              </div>
+            </div>`;
+        }
+
+        if (activeTab === 'whatsapp') {
+          const wa = config.whatsapp;
+          const prev = fillTpl(wa.confirmTemplate, { full_name: 'Karthik', course: 'Full Stack Developer', branch: 'OMR Thoraipakkam', ref_id: 'GT-2026-K8M2', promo_code: wa.promoCode, template_name: 'Course Enquiry', referral_link: buildFormUrl('course-enquiry', 'GT-2026-K8M2') });
+          return `
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+              <div class="lg:col-span-7 bg-white rounded-2xl border border-gt p-5 space-y-3.5">
+                <div class="flex justify-between items-center"><h2 class="font-bold text-lg text-[#18351E]">WhatsApp &amp; Promo Settings</h2><button type="button" id="testCardBtn" class="bg-gt-primary px-3.5 py-2 rounded-xl text-white text-xs font-bold">Sample Status Card</button></div>
+                <div class="grid grid-cols-2 gap-3">
+                  <div><label class="block text-xs font-semibold mb-1">WhatsApp Number</label><input type="text" data-wk="number" value="${esc(wa.number)}" class="wf gt-input w-full rounded-xl border border-slate-300 px-3 py-2 text-sm font-mono"/></div>
+                  <div><label class="block text-xs font-semibold mb-1">Promo Code</label><input type="text" data-wk="promoCode" value="${esc(wa.promoCode)}" class="wf gt-input w-full rounded-xl border border-slate-300 px-3 py-2 text-sm font-mono font-bold"/></div>
+                </div>
+                <div class="flex items-center justify-between p-3 rounded-xl bg-[#F7FAF7] border border-gt">
+                  <label class="flex items-center gap-2 text-xs font-bold"><input type="checkbox" id="waAuto" ${wa.autoOpen ? 'checked' : ''} class="w-4 h-4 accent-[#1B3B22]"/> Auto-Open Countdown</label>
+                  <input type="number" min="2" max="15" data-wk="autoOpenSeconds" value="${esc(wa.autoOpenSeconds)}" class="wf gt-input w-20 rounded-lg border border-slate-300 px-2 py-1 text-xs"/>
+                </div>
+                <div><label class="block text-xs font-semibold mb-1">Promo Title</label><input type="text" data-wk="promoTitle" value="${esc(wa.promoTitle)}" class="wf gt-input w-full rounded-xl border border-slate-300 px-3 py-2 text-sm"/></div>
+                <div><label class="block text-xs font-semibold mb-1">Promo Subtitle</label><input type="text" data-wk="promoSubtitle" value="${esc(wa.promoSubtitle)}" class="wf gt-input w-full rounded-xl border border-slate-300 px-3 py-2 text-sm"/></div>
+                <div class="flex flex-wrap gap-1.5">${WA_VARS.map(v => `<button type="button" data-cv="${v}" class="cv-btn px-2 py-1 rounded bg-gt-sage text-[#18351E] text-[11px] font-mono font-semibold">${v}</button>`).join('')}</div>
+                <div><label class="block text-xs font-semibold mb-1">Confirmation Template</label><textarea data-wk="confirmTemplate" rows="4" class="wf gt-input w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-mono">${esc(wa.confirmTemplate)}</textarea></div>
+                <div><label class="block text-xs font-semibold mb-1">Referral Share Template</label><textarea data-wk="shareTemplate" rows="3" class="wf gt-input w-full rounded-xl border border-slate-300 px-3 py-2 text-xs font-mono">${esc(wa.shareTemplate)}</textarea></div>
+              </div>
+              <div class="lg:col-span-5 bg-white rounded-2xl border border-gt p-5 space-y-3 h-fit">
+                <h3 class="font-bold text-sm text-[#18351E]">Live WhatsApp Bubble Preview</h3>
+                <div class="wa-bg rounded-xl p-4 border border-gt"><div class="wa-bubble p-3 text-xs whitespace-pre-line">${esc(prev)}</div></div>
+              </div>
+            </div>`;
+        }
+
+        if (activeTab === 'sheets') {
+          const code = genCodeGs();
+          return `
+            <div class="space-y-4">
+              <div class="bg-white rounded-2xl border border-gt p-5 space-y-3.5">
+                <h2 class="font-bold text-lg text-[#18351E]">Google Sheets Connection</h2>
+                <input type="url" id="shUrl" value="${esc(config.sheets.scriptUrl)}" placeholder="https://script.google.com/macros/s/.../exec" class="gt-input w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm font-mono"/>
+                <label class="flex items-center gap-2 text-xs font-medium"><input type="checkbox" id="shSync" ${config.sheets.syncConfig ? 'checked' : ''} class="w-4 h-4 accent-[#1B3B22]"/> Enable Live <code class="bg-slate-100 px-1 rounded">_FormConfig</code> Sync</label>
+                <div class="flex flex-wrap gap-2">
+                  <button type="button" id="shPush" class="touch-btn bg-gt-primary px-4 py-2 rounded-xl text-white text-xs font-bold">Push Config to Sheet</button>
+                  <button type="button" id="shTest" class="touch-btn px-4 py-2 rounded-xl bg-gt-sage text-[#18351E] text-xs font-bold">Test Connection</button>
+                </div>
+              </div>
+              <div class="bg-white rounded-2xl border border-gt overflow-hidden">
+                <div class="px-4 py-3 bg-[#F7FAF7] border-b border-gt flex justify-between items-center"><span class="font-bold text-sm text-[#18351E]">Code.gs (Apps Script)</span><button type="button" id="copyGs" class="bg-gt-primary px-3.5 py-1.5 rounded-lg text-white text-xs font-bold">Copy Code.gs</button></div>
+                <pre class="p-4 text-xs font-mono bg-[#0B1F10] text-emerald-200 overflow-x-auto max-h-72"><code>${esc(code)}</code></pre>
+              </div>
+            </div>`;
+        }
+
+        // TAB 7: RESPONSES & PUBLISH
+        const rows = remoteResponses !== null ? remoteResponses : localResponses;
+        const refs = rows.reduce((s, r) => s + (Number(r.referral_count) || 0), 0);
+        const cc = {}; rows.forEach(r => { if (r.course) cc[r.course] = (cc[r.course] || 0) + 1; });
+        const topC = Object.keys(cc).sort((a, b) => cc[b] - cc[a])[0] || '—';
+        const q = searchQ.trim().toLowerCase();
+        const filtered = rows.filter(r => !q || JSON.stringify(r).toLowerCase().includes(q));
+
+        return `
+          <div class="space-y-5">
+            <!-- Publish & Export Card -->
+            <div class="bg-[#1B3B22] text-white rounded-2xl p-5 border border-[#D4AF37] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <h2 class="font-bold text-lg text-[#FFF1A8]">Publish to GitHub Pages (Free Hosting)</h2>
+                <p class="text-xs text-emerald-100 mt-1">Download a standalone <code class="font-mono">index.html</code> with all templates, brochures, WhatsApp settings &amp; Sheet URL baked in.</p>
+              </div>
+              <div class="flex flex-wrap gap-2 shrink-0">
+                <button type="button" id="pubPrevBtn" class="touch-btn px-4 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white text-xs font-bold">Desktop / Mobile Preview</button>
+                <button type="button" id="pubExportBtn" class="touch-btn px-4 py-2 rounded-xl bg-[#F5D061] hover:bg-[#E6B83A] text-[#18351E] text-xs font-extrabold">Download index.html</button>
+              </div>
+            </div>
+
+            <!-- KPI Cards -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+              <div class="bg-white rounded-2xl border border-gt p-4"><div class="text-xs text-[#525E56]">Total Responses</div><div class="font-extrabold text-2xl text-[#18351E] mt-1">${rows.length}</div></div>
+              <div class="bg-white rounded-2xl border border-gt p-4"><div class="text-xs text-[#525E56]">Referrals Credited</div><div class="font-extrabold text-2xl text-[#9A6B11] mt-1">${refs}</div></div>
+              <div class="bg-white rounded-2xl border border-gt p-4"><div class="text-xs text-[#525E56]">Top Course</div><div class="font-bold text-xs sm:text-sm text-[#18351E] mt-2 truncate">${esc(topC)}</div></div>
+              <div class="bg-white rounded-2xl border border-gt p-4"><div class="text-xs text-[#525E56]">Storage Mode</div><div class="font-bold text-xs sm:text-sm text-[#4A7730] mt-2">${isSheetLinked() ? 'Google Sheets Live' : 'Demo Mode (Local)'}</div></div>
+            </div>
+
+            <!-- Responses Table & Mobile Cards -->
+            <div class="bg-white rounded-2xl border border-gt overflow-hidden">
+              <div class="p-3.5 border-b flex flex-wrap gap-2 justify-between items-center">
+                <input type="search" id="rSearch" value="${esc(searchQ)}" placeholder="Search name, Ref ID, course..." class="gt-input flex-1 min-w-[200px] rounded-xl border border-slate-300 px-3 py-1.5 text-xs"/>
+                <div class="flex gap-2">
+                  ${isSheetLinked() ? `<button type="button" id="rSyncBtn" class="touch-btn bg-gt-primary px-3 py-1.5 rounded-xl text-white text-xs font-bold">Refresh Sheet</button>` : ''}
+                  <button type="button" id="rCsvBtn" class="touch-btn px-3 py-1.5 rounded-xl bg-gt-sage text-[#18351E] text-xs font-bold">Export CSV</button>
+                </div>
+              </div>
+              <div class="hidden md:block overflow-x-auto">
+                <table class="w-full text-left text-xs">
+                  <thead class="bg-[#F7FAF7] text-[#525E56] uppercase border-b border-gt"><tr><th class="px-4 py-3">Ref ID</th><th class="px-4 py-3">Student</th><th class="px-4 py-3">Course &amp; Branch</th><th class="px-4 py-3">Referral</th><th class="px-4 py-3 text-right">Action</th></tr></thead>
+                  <tbody class="divide-y divide-slate-100">
+                    ${filtered.map((r, i) => `<tr><td class="px-4 py-3 font-mono font-bold text-[#18351E]">${esc(r.ref_id)}</td><td class="px-4 py-3"><div class="font-bold">${esc(r.full_name)}</div><div class="text-[11px] text-[#525E56]">${esc(r.phone)}</div></td><td class="px-4 py-3"><div>${esc(r.course)}</div><div class="text-[11px] text-[#525E56]">${esc(r.branch)}</div></td><td class="px-4 py-3">${r.referred_by ? `<span class="px-2 py-0.5 rounded-full bg-[#FDF8E7] text-[#9A6B11] text-[10px] font-bold">Via ${esc(r.referred_by)}</span> ` : ''}${Number(r.referral_count) > 0 ? `<span class="px-2 py-0.5 rounded-full bg-gt-sage text-[#18351E] text-[10px] font-bold">★ Eligible (${r.referral_count})</span>` : '<span class="text-slate-400">0</span>'}</td><td class="px-4 py-3 text-right"><button type="button" data-vr="${i}" class="font-bold text-[#4A7730] hover:underline">View</button></td></tr>`).join('')}
+                  </tbody>
+                </table>
+              </div>
+              <div class="md:hidden divide-y divide-slate-100">
+                ${filtered.map((r, i) => `<div class="p-4 flex justify-between items-start gap-2"><div><div class="font-bold text-sm text-[#18351E]">${esc(r.full_name)}</div><div class="text-xs text-[#525E56]">${esc(r.course)} · <span class="font-mono">${esc(r.ref_id)}</span></div></div><button type="button" data-vr="${i}" class="px-3 py-1.5 rounded-lg bg-gt-sage text-[#18351E] text-xs font-bold">View</button></div>`).join('')}
+              </div>
+            </div>
+          </div>`;
+      }
+
+      function bindAdminTabEvents() {
+        if (activeTab === 'templates') {
+          document.getElementById('newTplBtn').onclick = () => {
+            const id = `custom-${Date.now().toString(36)}`;
+            config.templates.push({ id, name: 'New Custom Form', sheetTab: 'Custom_Form', badge: 'Greens Form', description: 'Fill in the details below.', fields: [{ id: `f_${Date.now()}`, type: 'text', label: 'Full Name', key: 'full_name', required: true, placeholder: 'Enter name', options: [] }] });
+            saveConfig(); renderApp(); showToast('Template created!');
+          };
+          document.querySelectorAll('[data-def]').forEach(b => { b.onclick = () => { config.activeTemplateId = b.dataset.def; currentTemplateId = b.dataset.def; saveConfig(); renderApp(); }; });
+          document.querySelectorAll('[data-edit]').forEach(b => { b.onclick = () => { builderTemplateId = b.dataset.edit; selectedFieldId = null; activeTab = 'builder'; renderApp(); }; });
+          document.querySelectorAll('[data-copy-u]').forEach(b => { b.onclick = () => copyText(b.dataset.copyU, 'Template URL copied!'); });
+          document.querySelectorAll('[data-dup-t]').forEach(b => {
+            b.onclick = () => {
+              const src = getTpl(b.dataset.dupT); const copy = JSON.parse(JSON.stringify(src));
+              copy.id = `${src.id}-copy-${Date.now().toString(36).slice(-3)}`; copy.name = `${src.name} (Copy)`;
+              config.templates.push(copy); saveConfig(); renderApp();
+            };
+          });
+          document.querySelectorAll('[data-del-t]').forEach(b => {
+            b.onclick = () => { config.templates = config.templates.filter(t => t.id !== b.dataset.delT); if (config.activeTemplateId === b.dataset.delT) config.activeTemplateId = config.templates[0].id; saveConfig(); renderApp(); };
+          });
+        }
+
+        if (activeTab === 'builder') {
+          const tpl = getTpl(builderTemplateId);
+          document.getElementById('bTplSel').onchange = e => { builderTemplateId = e.target.value; selectedFieldId = null; renderApp(); };
+          document.getElementById('bSheetTab').oninput = e => { tpl.sheetTab = e.target.value; saveConfig(); };
+          document.getElementById('addQBtn').onclick = () => { const f = { id: `q_${Date.now()}`, type: 'text', label: 'New Question', key: `q_${Date.now().toString(36)}`, required: false, placeholder: '', options: [] }; tpl.fields.push(f); selectedFieldId = f.id; saveConfig(); renderApp(); };
+          document.getElementById('addSBtn').onclick = () => { const f = { id: `s_${Date.now()}`, type: 'section', label: 'New Section', helper: '', key: '', required: false, placeholder: '', options: [] }; tpl.fields.push(f); selectedFieldId = f.id; saveConfig(); renderApp(); };
+          document.querySelectorAll('[data-sf]').forEach(el => { el.onclick = () => { selectedFieldId = el.dataset.sf; renderApp(); }; });
+          document.querySelectorAll('[data-up]').forEach(b => { b.onclick = () => { const i = Number(b.dataset.up); if (i > 0) { [tpl.fields[i - 1], tpl.fields[i]] = [tpl.fields[i], tpl.fields[i - 1]]; saveConfig(); renderApp(); } }; });
+          document.querySelectorAll('[data-dn]').forEach(b => { b.onclick = () => { const i = Number(b.dataset.dn); if (i < tpl.fields.length - 1) { [tpl.fields[i + 1], tpl.fields[i]] = [tpl.fields[i], tpl.fields[i + 1]]; saveConfig(); renderApp(); } }; });
+          document.querySelectorAll('[data-df]').forEach(b => { b.onclick = () => { const i = Number(b.dataset.df); const c = JSON.parse(JSON.stringify(tpl.fields[i])); c.id = `f_${Date.now()}`; tpl.fields.splice(i + 1, 0, c); saveConfig(); renderApp(); }; });
+          document.querySelectorAll('[data-xf]').forEach(b => { b.onclick = () => { tpl.fields.splice(Number(b.dataset.xf), 1); selectedFieldId = null; saveConfig(); renderApp(); }; });
+
+          const sel = tpl.fields.find(f => f.id === selectedFieldId);
+          if (sel) {
+            document.getElementById('iLbl').oninput = e => { sel.label = e.target.value; saveConfig(); };
+            document.getElementById('iType').onchange = e => { sel.type = e.target.value; if (['select', 'radio', 'checkbox'].includes(sel.type) && !sel.options.length) sel.options = ['Option 1', 'Option 2']; saveConfig(); renderApp(); };
+            const ik = document.getElementById('iKey'); if (ik) ik.oninput = e => { sel.key = e.target.value; saveConfig(); };
+            document.getElementById('iPh').oninput = e => { sel.placeholder = e.target.value; saveConfig(); };
+            const ir = document.getElementById('iReq'); if (ir) ir.onchange = e => { sel.required = e.target.checked; saveConfig(); };
+            const io = document.getElementById('iOpts'); if (io) io.oninput = e => { sel.options = e.target.value.split('\n').map(x => x.trim()).filter(Boolean); saveConfig(); };
+          }
+        }
+
+        if (activeTab === 'branding') {
+          document.querySelectorAll('.bf').forEach(el => { el.oninput = e => { config.branding[el.dataset.bk] = e.target.value; saveConfig(); }; });
+          document.getElementById('admPassSet').oninput = e => { config.security.adminPasscode = e.target.value; saveConfig(); };
+          document.querySelectorAll('.tp-btn').forEach(b => {
+            b.onclick = () => {
+              const p = THEME_PRESETS.find(x => x.id === b.dataset.tp);
+              if (p) { config.theme = { ...p, presetId: p.id }; saveConfig(); applyTheme(); renderApp(); }
+            };
+          });
+          document.getElementById('cPri').oninput = e => { config.theme.primary = e.target.value; config.theme.presetId = 'custom'; saveConfig(); applyTheme(); };
+          document.getElementById('cAcc').oninput = e => { config.theme.accent = e.target.value; config.theme.presetId = 'custom'; saveConfig(); applyTheme(); };
+          document.querySelectorAll('.bt').forEach(el => { el.onchange = e => { config.branding[el.dataset.bt] = e.target.checked; saveConfig(); }; });
+        }
+
+        if (activeTab === 'brochures') {
+          document.getElementById('defBrUrl').oninput = e => { config.brochures.defaultUrl = e.target.value; saveConfig(); };
+          document.getElementById('addBrBtn').onclick = () => { config.brochures.courses[`New Course ${Object.keys(config.brochures.courses).length + 1}`] = 'DEMO_SYLLABUS'; saveConfig(); renderApp(); };
+          document.querySelectorAll('.br-in').forEach(el => { el.oninput = e => { config.brochures.courses[el.dataset.brC] = e.target.value; saveConfig(); }; });
+          document.querySelectorAll('[data-br-t]').forEach(b => { b.onclick = () => downloadBrochure(b.dataset.brT); });
+        }
+
+        if (activeTab === 'whatsapp') {
+          document.querySelectorAll('.wf').forEach(el => { el.oninput = e => { config.whatsapp[el.dataset.wk] = e.target.value; saveConfig(); }; });
+          document.getElementById('waAuto').onchange = e => { config.whatsapp.autoOpen = e.target.checked; saveConfig(); };
+          document.querySelectorAll('.cv-btn').forEach(b => { b.onclick = () => copyText(b.dataset.cv, `Copied ${b.dataset.cv}`); });
+          document.getElementById('testCardBtn').onclick = () => generateStatusCard({ course: 'Full Stack Developer', refId: 'GT-2026-DEMO', name: 'Karthik' });
+        }
+
+        if (activeTab === 'sheets') {
+          document.getElementById('shUrl').oninput = e => { config.sheets.scriptUrl = e.target.value.trim(); saveConfig(); };
+          document.getElementById('shSync').onchange = e => { config.sheets.syncConfig = e.target.checked; saveConfig(); };
+          document.getElementById('copyGs').onclick = () => copyText(genCodeGs(), 'Code.gs copied!');
+          document.getElementById('shPush').onclick = async () => {
+            if (!isSheetLinked()) return showToast('Enter Apps Script URL first.', 'error');
+            await fetch(config.sheets.scriptUrl.trim(), { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ action: 'saveConfig', config }) });
+            showToast('Config pushed to _FormConfig!');
+          };
+          document.getElementById('shTest').onclick = async () => {
+            if (!isSheetLinked()) return showToast('Enter Apps Script URL first.', 'error');
+            try { const r = await fetch(`${config.sheets.scriptUrl.trim()}?action=status`); const d = await r.json(); showToast(d.status === 'ok' ? 'Connected to Google Sheets!' : 'Check deployment', d.status === 'ok' ? 'success' : 'error'); }
+            catch (e) { showToast('Connection test failed. Check Web App access = Anyone.', 'error'); }
+          };
+        }
+
+        if (activeTab === 'responses') {
+          document.getElementById('pubPrevBtn').onclick = () => { appMode = 'preview'; lastSubmission = null; renderApp(); };
+          document.getElementById('pubExportBtn').onclick = () => {
+            const safeJson = JSON.stringify(config, null, 2).replace(/<\/script>/gi, '<\\/script>');
+            const html = PRISTINE_HTML_TEMPLATE.replace(/(<script id="greens-default-config" type="application\/json">)[\s\S]*?(<\/script>)/, `$1\n${safeJson}\n  $2`);
+            downloadFile(html, 'index.html', 'text/html');
+            showToast('Standalone index.html exported for GitHub Pages!');
+          };
+          document.getElementById('rSearch').oninput = e => { searchQ = e.target.value; renderApp(); };
+          const syncBtn = document.getElementById('rSyncBtn');
+          if (syncBtn) syncBtn.onclick = async () => {
+            try { const r = await fetch(`${config.sheets.scriptUrl.trim()}?action=getResponses`); const d = await r.json(); if (d.rows) { remoteResponses = d.rows; renderApp(); showToast('Responses synced!'); } }
+            catch (e) { showToast('Could not fetch remote rows.', 'error'); }
+          };
+          document.getElementById('rCsvBtn').onclick = () => {
+            const rows = remoteResponses !== null ? remoteResponses : localResponses;
+            if (!rows.length) return showToast('No responses to export.', 'info');
+            const keys = Array.from(new Set(rows.flatMap(r => Object.keys(r))));
+            const csv = [keys.join(','), ...rows.map(r => keys.map(k => `"${String(r[k] ?? '').replace(/"/g, '""')}"`).join(','))].join('\n');
+            downloadFile(csv, 'greens-responses.csv', 'text/csv');
+          };
+          document.querySelectorAll('[data-vr]').forEach(b => {
+            b.onclick = () => {
+              const rows = (remoteResponses !== null ? remoteResponses : localResponses).filter(r => !searchQ || JSON.stringify(r).toLowerCase().includes(searchQ.toLowerCase()));
+              const row = rows[Number(b.dataset.vr)]; if (!row) return;
+              openModal(`<div class="h-1.5 grad-top-accent"></div><div class="p-6"><div class="flex justify-between items-center pb-3 border-b"><h3 class="font-bold text-lg text-[#18351E]">${esc(row.full_name || 'Response Details')}</h3><button type="button" id="clVr" class="text-2xl leading-none text-slate-400">&times;</button></div><div class="mt-4 space-y-2 text-xs">${Object.entries(row).map(([k, v]) => `<div class="flex justify-between gap-3 py-1 border-b border-slate-50"><span class="font-mono text-slate-500">${esc(k)}</span><span class="font-semibold text-right text-[#112217]">${esc(v || '—')}</span></div>`).join('')}</div></div>`, 'max-w-lg');
+              document.getElementById('clVr').onclick = closeModal;
+            };
+          });
+        }
+      }
+
+      // ==================== LIVE PREVIEW MODE ====================
+      function renderPreviewMode() {
+        const tpl = getTpl(currentTemplateId), isMob = previewViewport === 'mobile';
+        appRoot.innerHTML = `
+          <div class="sticky top-0 z-50 bg-[#142C19] text-white border-b border-[#D4AF37]/40 px-4 py-2.5 flex flex-wrap items-center justify-between gap-2">
+            <span class="font-bold text-xs sm:text-sm">Live Responsive Preview</span>
+            <div class="inline-flex bg-white/10 p-1 rounded-xl">
+              <button type="button" id="vpDesk" class="px-3 py-1 rounded-lg text-xs font-bold ${!isMob ? 'bg-[#F5D061] text-[#18351E]' : 'text-emerald-100'}">Desktop</button>
+              <button type="button" id="vpMob" class="px-3 py-1 rounded-lg text-xs font-bold ${isMob ? 'bg-[#F5D061] text-[#18351E]' : 'text-emerald-100'}">Mobile (390px)</button>
+            </div>
+            <button type="button" id="exitPrev" class="px-3.5 py-1.5 rounded-xl bg-white text-[#18351E] text-xs font-bold">&larr; Back to Admin</button>
+          </div>
+          <div class="flex-1 ${isMob ? 'bg-slate-800 py-6 px-3 flex justify-center' : 'flex flex-col'}">
+            ${isMob ? `<div class="w-full max-w-[390px] rounded-[34px] border-[10px] border-slate-950 shadow-2xl overflow-hidden bg-[#F7FAF7] max-h-[80vh] overflow-y-auto">${renderStudentPageHtml(tpl, true)}</div>` : renderStudentPageHtml(tpl, false)}
+          </div>
+        `;
+        document.getElementById('vpDesk').onclick = () => { previewViewport = 'desktop'; renderApp(); };
+        document.getElementById('vpMob').onclick = () => { previewViewport = 'mobile'; renderApp(); };
+        document.getElementById('exitPrev').onclick = () => { appMode = 'admin'; renderApp(); };
+        bindStudentEvents(tpl);
+      }
+
+      // ==================== RENDER & INIT ====================
+      function renderApp() {
+        clearInterval(waTimer);
+        applyTheme();
+        if (appMode === 'admin' && isAdminAuth) renderAdminView();
+        else if (appMode === 'preview' && isAdminAuth) renderPreviewMode();
+        else {
+          const tpl = getTpl(currentTemplateId);
+          appRoot.innerHTML = renderStudentPageHtml(tpl, false);
+          bindStudentEvents(tpl);
+        }
+      }
+
+      function init() {
+        const p = new URLSearchParams(window.location.search);
+        if (p.get('referred_by')) incomingRef = p.get('referred_by').trim().toUpperCase();
+        if (p.get('form') && config.templates.some(t => t.id === p.get('form'))) currentTemplateId = p.get('form');
+        if (window.location.hash === '#admin' || p.get('mode') === 'admin') {
+          if (isAdminAuth) appMode = 'admin';
+          else { appMode = 'student'; renderApp(); openAdminLogin(); return; }
+        }
+        renderApp();
+        if (isSheetLinked() && config.sheets.syncConfig) {
+          fetch(`${config.sheets.scriptUrl.trim()}?action=getConfig`).then(r => r.json()).then(d => {
+            if (d && d.status === 'ok' && d.config && Array.isArray(d.config.templates)) { config = d.config; renderApp(); }
+          }).catch(() => {});
+        }
+      }
+
+      window.addEventListener('hashchange', () => {
+        if (window.location.hash === '#admin') { if (isAdminAuth) { appMode = 'admin'; renderApp(); } else openAdminLogin(); }
+        else { appMode = 'student'; renderApp(); }
+      });
+
+      init();
+    })();
+  </script>
+</body>
+</html>
